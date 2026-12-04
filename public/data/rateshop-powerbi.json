@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T15:04:09+00:00",
+  "generatedAt": "2026-12-04T09:33:05+00:00",
   "source": "Power BI - Franchisees - Booking (Autounion Partners App), visual Minimum Rental per Pickup Date",
   "companies": [
     "Autounion",
-    "Drivalia",
     "Cael",
+    "Drivalia",
     "Drive on Holidays",
     "Tangerine"
   ],
@@ -21,2559 +21,2538 @@
   "locations": {
     "Lisboa": {
       "small": {
-        "2026-12-01": {
-          "Autounion": 49.21,
-          "Drivalia": 20.67,
-          "Cael": 50.52,
-          "Drive on Holidays": 30.38,
-          "Tangerine": 12.18
-        },
-        "2026-12-02": {
-          "Autounion": 49.21,
-          "Drivalia": 21.48,
-          "Cael": 49.44,
-          "Drive on Holidays": 29.39,
-          "Tangerine": 12.18
-        },
-        "2026-12-03": {
-          "Autounion": 49.24,
-          "Drivalia": 21.48,
-          "Cael": 48.19,
-          "Drive on Holidays": 29.18,
-          "Tangerine": 12.18
-        },
         "2026-12-04": {
           "Autounion": 49.21,
-          "Drivalia": 20.67,
           "Cael": 50.52,
+          "Drivalia": 14.09,
           "Drive on Holidays": 30.38,
-          "Tangerine": 12.18
+          "Tangerine": null
         },
         "2026-12-05": {
-          "Autounion": 49.21,
-          "Drivalia": 20.67,
-          "Cael": 77.23,
-          "Drive on Holidays": 30.38,
-          "Tangerine": 12.18
+          "Autounion": 51.27,
+          "Cael": 88.56,
+          "Drivalia": 18.99,
+          "Drive on Holidays": 26.81,
+          "Tangerine": 13.79
         },
         "2026-12-06": {
-          "Autounion": 54.52,
-          "Drivalia": 21.86,
-          "Cael": 77.23,
-          "Drive on Holidays": 30.38,
-          "Tangerine": 12.18
+          "Autounion": 53.8,
+          "Cael": 90.39,
+          "Drivalia": 17.61,
+          "Drive on Holidays": 30.59,
+          "Tangerine": 13.79
         },
         "2026-12-07": {
-          "Autounion": 44.31,
-          "Drivalia": 20.64,
-          "Cael": 72.23,
-          "Drive on Holidays": 29.18,
-          "Tangerine": 12.36
+          "Autounion": 50.5,
+          "Cael": 91.74,
+          "Drivalia": 22.16,
+          "Drive on Holidays": 30.59,
+          "Tangerine": 19.25
         },
         "2026-12-08": {
-          "Autounion": 45.72,
-          "Drivalia": 20.64,
-          "Cael": 73.67,
-          "Drive on Holidays": 29.18,
-          "Tangerine": 12.36
+          "Autounion": 53.8,
+          "Cael": 92.77,
+          "Drivalia": 22.16,
+          "Drive on Holidays": 30.59,
+          "Tangerine": 19.25
         },
         "2026-12-09": {
-          "Autounion": 45.72,
-          "Drivalia": 20.66,
-          "Cael": 73.67,
-          "Drive on Holidays": 29.2,
-          "Tangerine": 12.36
+          "Autounion": 55.92,
+          "Cael": 92.77,
+          "Drivalia": 17.61,
+          "Drive on Holidays": 30.75,
+          "Tangerine": 19.25
         },
         "2026-12-10": {
-          "Autounion": 49.21,
-          "Drivalia": 20.67,
-          "Cael": 75.51,
-          "Drive on Holidays": 29.18,
-          "Tangerine": 12.36
+          "Autounion": 50.5,
+          "Cael": 100.26,
+          "Drivalia": 18.99,
+          "Drive on Holidays": 30.59,
+          "Tangerine": 19.25
         },
         "2026-12-11": {
-          "Autounion": 54.52,
-          "Drivalia": 113.82,
-          "Cael": 92.63,
-          "Drive on Holidays": 29.18,
-          "Tangerine": 12.71
+          "Autounion": 53.8,
+          "Cael": 90.39,
+          "Drivalia": 75.29,
+          "Drive on Holidays": 30.59,
+          "Tangerine": 17.29
         },
         "2026-12-12": {
-          "Autounion": null,
-          "Drivalia": 107.25,
-          "Cael": 89.08,
-          "Drive on Holidays": 29.18,
-          "Tangerine": 12.71
+          "Autounion": 49.74,
+          "Cael": 90.62,
+          "Drivalia": 69.62,
+          "Drive on Holidays": 30.59,
+          "Tangerine": 15.47
         },
         "2026-12-13": {
-          "Autounion": 49.45,
-          "Drivalia": 107.25,
-          "Cael": 84.97,
-          "Drive on Holidays": 50.79,
-          "Tangerine": 12.71
+          "Autounion": 57.09,
+          "Cael": 86.42,
+          "Drivalia": 69.62,
+          "Drive on Holidays": 61.18,
+          "Tangerine": 15.47
         },
         "2026-12-14": {
-          "Autounion": 53.85,
-          "Drivalia": 108.98,
-          "Cael": 90.62,
-          "Drive on Holidays": 51.98,
-          "Tangerine": 18.11
+          "Autounion": 64.18,
+          "Cael": 97.34,
+          "Drivalia": 78.26,
+          "Drive on Holidays": 66.91,
+          "Tangerine": 22.4
         },
         "2026-12-15": {
-          "Autounion": 50.86,
-          "Drivalia": 110.3,
-          "Cael": 86.53,
-          "Drive on Holidays": 52.0,
-          "Tangerine": 18.11
+          "Autounion": 56.7,
+          "Cael": 85.6,
+          "Drivalia": 69.14,
+          "Drive on Holidays": 60.33,
+          "Tangerine": 22.4
         },
         "2026-12-16": {
-          "Autounion": 56.66,
-          "Drivalia": 114.66,
-          "Cael": 97.34,
-          "Drive on Holidays": 53.87,
-          "Tangerine": 18.11
+          "Autounion": 68.48,
+          "Cael": 84.21,
+          "Drivalia": 67.44,
+          "Drive on Holidays": 59.06,
+          "Tangerine": 22.4
         },
         "2026-12-17": {
-          "Autounion": 52.47,
-          "Drivalia": 112.77,
-          "Cael": 88.32,
-          "Drive on Holidays": 53.4,
-          "Tangerine": 18.11
+          "Autounion": 70.2,
+          "Cael": 85.6,
+          "Drivalia": 69.14,
+          "Drive on Holidays": 60.33,
+          "Tangerine": 22.4
         },
         "2026-12-18": {
-          "Autounion": 49.9,
-          "Drivalia": 107.23,
-          "Cael": 116.73,
-          "Drive on Holidays": 51.26,
-          "Tangerine": 65.84
+          "Autounion": 67.82,
+          "Cael": 114.6,
+          "Drivalia": 66.79,
+          "Drive on Holidays": 59.04,
+          "Tangerine": 80.09
         },
         "2026-12-19": {
-          "Autounion": 122.25,
-          "Drivalia": 107.23,
-          "Cael": 152.38,
-          "Drive on Holidays": 97.72,
-          "Tangerine": 65.84
+          "Autounion": 79.13,
+          "Cael": 175.5,
+          "Drivalia": 72.71,
+          "Drive on Holidays": 119.74,
+          "Tangerine": 87.18
         },
         "2026-12-20": {
-          "Autounion": 112.46,
-          "Drivalia": 103.58,
-          "Cael": 168.94,
-          "Drive on Holidays": 95.63,
-          "Tangerine": 63.6
+          "Autounion": 127.8,
+          "Cael": 165.96,
+          "Drivalia": 66.79,
+          "Drive on Holidays": 112.49,
+          "Tangerine": 80.09
         },
         "2026-12-21": {
-          "Autounion": 112.46,
-          "Drivalia": 103.58,
-          "Cael": 180.04,
-          "Drive on Holidays": 95.63,
-          "Tangerine": 87.23
+          "Autounion": 140.17,
+          "Cael": 179.09,
+          "Drivalia": 73.26,
+          "Drive on Holidays": 120.81,
+          "Tangerine": 126.54
         },
         "2026-12-22": {
-          "Autounion": 131.28,
-          "Drivalia": 121.37,
-          "Cael": 212.1,
-          "Drive on Holidays": 108.38,
-          "Tangerine": 101.82
+          "Autounion": 140.17,
+          "Cael": 216.24,
+          "Drivalia": 72.71,
+          "Drive on Holidays": 119.74,
+          "Tangerine": 125.6
         },
         "2026-12-23": {
-          "Autounion": 129.53,
-          "Drivalia": 114.66,
-          "Cael": 184.31,
-          "Drive on Holidays": 102.71,
-          "Tangerine": 95.67
+          "Autounion": 132.3,
+          "Cael": 182.2,
+          "Drivalia": 69.14,
+          "Drive on Holidays": 114.94,
+          "Tangerine": 119.43
         },
         "2026-12-24": {
-          "Autounion": 944.04,
-          "Drivalia": 104.59,
-          "Cael": 173.83,
-          "Drive on Holidays": 95.67,
-          "Tangerine": 88.08
+          "Autounion": 1000.71,
+          "Cael": 162.88,
+          "Drivalia": 67.44,
+          "Drive on Holidays": 112.53,
+          "Tangerine": 116.49
         },
         "2026-12-25": {
-          "Autounion": 941.14,
-          "Drivalia": 112.77,
-          "Cael": 183.28,
-          "Drive on Holidays": 101.8,
-          "Tangerine": 130.04
+          "Autounion": 1078.89,
+          "Cael": 161.92,
+          "Drivalia": 72.71,
+          "Drive on Holidays": 119.74,
+          "Tangerine": 138.06
         },
         "2026-12-26": {
-          "Autounion": 122.43,
-          "Drivalia": 112.77,
-          "Cael": 199.98,
-          "Drive on Holidays": 101.8,
-          "Tangerine": 130.04
+          "Autounion": 203.61,
+          "Cael": 185.05,
+          "Drivalia": 70.47,
+          "Drive on Holidays": 116.61,
+          "Tangerine": 133.81
         },
         "2026-12-27": {
-          "Autounion": 122.43,
-          "Drivalia": 112.77,
-          "Cael": 172.5,
-          "Drive on Holidays": 101.8,
-          "Tangerine": 130.04
+          "Autounion": 211.67,
+          "Cael": 199.24,
+          "Drivalia": 73.26,
+          "Drive on Holidays": 120.81,
+          "Tangerine": 139.1
         },
         "2026-12-28": {
-          "Autounion": 119.67,
-          "Drivalia": 107.23,
-          "Cael": 180.83,
-          "Drive on Holidays": 97.72,
-          "Tangerine": 116.13
+          "Autounion": 214.65,
+          "Cael": 189.61,
+          "Drivalia": 73.26,
+          "Drive on Holidays": 120.81,
+          "Tangerine": 119.79
         },
         "2026-12-29": {
-          "Autounion": 112.46,
-          "Drivalia": 103.58,
-          "Cael": 204.33,
-          "Drive on Holidays": 95.63,
-          "Tangerine": 112.18
+          "Autounion": 194.87,
+          "Cael": 191.35,
+          "Drivalia": 67.44,
+          "Drive on Holidays": 112.53,
+          "Tangerine": 110.29
         },
         "2026-12-30": {
-          "Autounion": 123.35,
-          "Drivalia": 113.61,
-          "Cael": 232.37,
-          "Drive on Holidays": 102.71,
-          "Tangerine": 123.04
+          "Autounion": 197.62,
+          "Cael": 226.08,
+          "Drivalia": 67.44,
+          "Drive on Holidays": 112.53,
+          "Tangerine": 110.29
         },
         "2026-12-31": {
           "Autounion": null,
-          "Drivalia": 121.37,
-          "Cael": 186.17,
-          "Drive on Holidays": 108.38,
-          "Tangerine": 131.44
+          "Cael": 187.77,
+          "Drivalia": 73.26,
+          "Drive on Holidays": 120.81,
+          "Tangerine": 119.79
         },
         "2027-01-01": {
           "Autounion": null,
-          "Drivalia": 107.23,
-          "Cael": 154.06,
-          "Drive on Holidays": 97.72,
-          "Tangerine": 42.91
+          "Cael": 121.84,
+          "Drivalia": 71.07,
+          "Drive on Holidays": 117.69,
+          "Tangerine": 59.95
         },
         "2027-01-02": {
-          "Autounion": 40.88,
-          "Drivalia": 58.66,
-          "Cael": 107.41,
-          "Drive on Holidays": 88.67,
-          "Tangerine": 41.85
+          "Autounion": 50.04,
+          "Cael": 123.16,
+          "Drivalia": 72.38,
+          "Drive on Holidays": 127.48,
+          "Tangerine": 66.01
         },
         "2027-01-03": {
-          "Autounion": 39.18,
-          "Drivalia": 51.51,
-          "Cael": 65.43,
-          "Drive on Holidays": 41.59,
-          "Tangerine": 43.2
+          "Autounion": 48.96,
+          "Cael": 65.97,
+          "Drivalia": 65.73,
+          "Drive on Holidays": 64.52,
+          "Tangerine": 59.95
         },
         "2027-01-04": {
-          "Autounion": 43.08,
-          "Drivalia": 52.58,
-          "Cael": 55.79,
-          "Drive on Holidays": 41.98,
-          "Tangerine": 31.98
+          "Autounion": 50.04,
+          "Cael": 69.91,
+          "Drivalia": 72.38,
+          "Drive on Holidays": 60.57,
+          "Tangerine": 38.68
         },
         "2027-01-05": {
-          "Autounion": 44.41,
-          "Drivalia": 54.2,
-          "Cael": 56.81,
-          "Drive on Holidays": 43.09,
-          "Tangerine": 32.97
+          "Autounion": 50.47,
+          "Cael": 67.25,
+          "Drivalia": 67.75,
+          "Drive on Holidays": 57.4,
+          "Tangerine": 36.21
         },
         "2027-01-06": {
-          "Autounion": 40.91,
-          "Drivalia": 53.8,
-          "Cael": 56.43,
-          "Drive on Holidays": 42.72,
-          "Tangerine": 32.72
+          "Autounion": 51.87,
+          "Cael": 68.23,
+          "Drivalia": 81.85,
+          "Drive on Holidays": 58.6,
+          "Tangerine": 37.21
         },
         "2027-01-07": {
-          "Autounion": 44.04,
-          "Drivalia": 57.9,
-          "Cael": 50.52,
-          "Drive on Holidays": 45.47,
-          "Tangerine": 35.22
+          "Autounion": 51.87,
+          "Cael": 68.23,
+          "Drivalia": 69.64,
+          "Drive on Holidays": 58.6,
+          "Tangerine": 37.21
         },
         "2027-01-08": {
-          "Autounion": 45.65,
-          "Drivalia": 55.71,
-          "Cael": 52.27,
-          "Drive on Holidays": 44.0,
-          "Tangerine": 33.41
+          "Autounion": 50.04,
+          "Cael": 59.96,
+          "Drivalia": 72.38,
+          "Drive on Holidays": 60.57,
+          "Tangerine": 38.68
         },
         "2027-01-09": {
-          "Autounion": 45.65,
-          "Drivalia": 55.71,
-          "Cael": 49.44,
-          "Drive on Holidays": 44.0,
-          "Tangerine": 33.41
+          "Autounion": 53.91,
+          "Cael": 63.05,
+          "Drivalia": 72.38,
+          "Drive on Holidays": 60.57,
+          "Tangerine": 38.68
         },
         "2027-01-10": {
-          "Autounion": 44.08,
-          "Drivalia": 53.8,
-          "Cael": 48.5,
-          "Drive on Holidays": 42.72,
-          "Tangerine": 32.26
+          "Autounion": 51.87,
+          "Cael": 61.58,
+          "Drivalia": 69.64,
+          "Drive on Holidays": 58.6,
+          "Tangerine": 37.21
         },
         "2027-01-11": {
-          "Autounion": 47.44,
-          "Drivalia": 57.9,
-          "Cael": 50.52,
-          "Drive on Holidays": 45.47,
-          "Tangerine": 33.74
+          "Autounion": 51.87,
+          "Cael": 68.23,
+          "Drivalia": 69.64,
+          "Drive on Holidays": 58.6,
+          "Tangerine": 36.26
         },
         "2027-01-12": {
-          "Autounion": 45.65,
-          "Drivalia": 55.71,
-          "Cael": 49.44,
-          "Drive on Holidays": 44.0,
-          "Tangerine": 32.46
+          "Autounion": 51.87,
+          "Cael": 68.23,
+          "Drivalia": 69.64,
+          "Drive on Holidays": 58.6,
+          "Tangerine": 36.26
         },
         "2027-01-13": {
-          "Autounion": 47.44,
-          "Drivalia": 57.9,
-          "Cael": 50.52,
-          "Drive on Holidays": 45.47,
-          "Tangerine": 33.74
+          "Autounion": 51.87,
+          "Cael": 68.23,
+          "Drivalia": 69.64,
+          "Drive on Holidays": 58.6,
+          "Tangerine": 36.26
         },
         "2027-01-14": {
-          "Autounion": 47.44,
-          "Drivalia": 57.9,
-          "Cael": 50.52,
-          "Drive on Holidays": 45.47,
-          "Tangerine": 33.74
+          "Autounion": 48.14,
+          "Cael": 58.04,
+          "Drivalia": 69.64,
+          "Drive on Holidays": 58.6,
+          "Tangerine": 36.26
         },
         "2027-01-15": {
-          "Autounion": 45.65,
-          "Drivalia": 55.71,
-          "Cael": 57.59,
-          "Drive on Holidays": 44.0,
-          "Tangerine": 30.73
+          "Autounion": 47.96,
+          "Cael": null,
+          "Drivalia": 64.39,
+          "Drive on Holidays": 55.39,
+          "Tangerine": 33.88
         },
         "2027-01-16": {
-          "Autounion": 44.04,
-          "Drivalia": 57.9,
-          "Cael": 50.52,
-          "Drive on Holidays": 45.47,
-          "Tangerine": 31.94
+          "Autounion": 45.65,
+          "Cael": 57.59,
+          "Drivalia": 55.71,
+          "Drive on Holidays": 44.0,
+          "Tangerine": 29.71
         },
         "2027-01-17": {
-          "Autounion": 44.08,
-          "Drivalia": 63.24,
-          "Cael": 48.5,
-          "Drive on Holidays": 42.72,
-          "Tangerine": 29.67
+          "Autounion": 42.36,
+          "Cael": 49.44,
+          "Drivalia": 55.71,
+          "Drive on Holidays": 44.0,
+          "Tangerine": 29.71
         },
         "2027-01-18": {
           "Autounion": 45.65,
+          "Cael": 57.59,
           "Drivalia": 55.71,
-          "Cael": 49.44,
           "Drive on Holidays": 44.0,
-          "Tangerine": 24.58
+          "Tangerine": 24.97
         },
         "2027-01-19": {
-          "Autounion": 40.91,
-          "Drivalia": 53.8,
-          "Cael": 48.5,
-          "Drive on Holidays": 42.72,
-          "Tangerine": 24.34
+          "Autounion": 44.04,
+          "Cael": 53.45,
+          "Drivalia": 57.9,
+          "Drive on Holidays": 45.47,
+          "Tangerine": 25.96
         },
         "2027-01-20": {
-          "Autounion": 47.44,
-          "Drivalia": 57.9,
-          "Cael": 58.94,
-          "Drive on Holidays": 45.47,
-          "Tangerine": 25.55
+          "Autounion": 45.65,
+          "Cael": 57.59,
+          "Drivalia": 55.71,
+          "Drive on Holidays": 44.0,
+          "Tangerine": 24.97
         },
         "2027-01-21": {
-          "Autounion": 45.65,
-          "Drivalia": 55.71,
-          "Cael": 49.44,
-          "Drive on Holidays": 44.0,
-          "Tangerine": 24.58
+          "Autounion": 47.44,
+          "Cael": 58.94,
+          "Drivalia": 57.9,
+          "Drive on Holidays": 45.47,
+          "Tangerine": 25.96
         },
         "2027-01-22": {
-          "Autounion": 47.44,
-          "Drivalia": 57.9,
-          "Cael": 50.52,
-          "Drive on Holidays": 45.47,
-          "Tangerine": 25.71
+          "Autounion": 42.36,
+          "Cael": 49.44,
+          "Drivalia": 55.71,
+          "Drive on Holidays": 44.0,
+          "Tangerine": 23.47
         },
         "2027-01-23": {
-          "Autounion": 44.08,
-          "Drivalia": 53.8,
-          "Cael": 48.5,
-          "Drive on Holidays": 42.72,
-          "Tangerine": 24.46
+          "Autounion": 47.44,
+          "Cael": 58.94,
+          "Drivalia": 57.9,
+          "Drive on Holidays": 45.47,
+          "Tangerine": 24.32
         },
         "2027-01-24": {
-          "Autounion": 44.04,
+          "Autounion": 47.44,
+          "Cael": 58.94,
           "Drivalia": 57.9,
-          "Cael": 50.52,
           "Drive on Holidays": 45.47,
-          "Tangerine": 25.71
+          "Tangerine": 24.32
         },
         "2027-01-25": {
-          "Autounion": 40.25,
-          "Drivalia": 56.84,
-          "Cael": 48.2,
-          "Drive on Holidays": 39.78,
-          "Tangerine": 24.46
+          "Autounion": 42.36,
+          "Cael": 49.44,
+          "Drivalia": 55.71,
+          "Drive on Holidays": 44.0,
+          "Tangerine": 23.59
         },
         "2027-01-26": {
-          "Autounion": 39.18,
-          "Drivalia": 51.51,
-          "Cael": 48.2,
-          "Drive on Holidays": 41.59,
-          "Tangerine": 24.46
+          "Autounion": 49.51,
+          "Cael": 51.77,
+          "Drivalia": 60.42,
+          "Drive on Holidays": 47.17,
+          "Tangerine": 25.56
         },
         "2027-01-27": {
-          "Autounion": 40.52,
-          "Drivalia": 58.12,
-          "Cael": 48.2,
-          "Drive on Holidays": 39.78,
-          "Tangerine": 24.46
+          "Autounion": 44.04,
+          "Cael": 50.52,
+          "Drivalia": 57.9,
+          "Drive on Holidays": 45.47,
+          "Tangerine": 24.48
         },
         "2027-01-28": {
-          "Autounion": 40.25,
-          "Drivalia": 56.84,
+          "Autounion": 37.83,
           "Cael": 54.64,
+          "Drivalia": 48.35,
           "Drive on Holidays": 39.78,
-          "Tangerine": 24.46
+          "Tangerine": 23.59
         },
         "2027-01-29": {
-          "Autounion": 40.25,
-          "Drivalia": 48.35,
+          "Autounion": 37.83,
           "Cael": 54.64,
+          "Drivalia": 48.35,
           "Drive on Holidays": 39.78,
-          "Tangerine": 24.69
+          "Tangerine": 24.92
+        },
+        "2027-01-30": {
+          "Autounion": 40.91,
+          "Cael": 56.43,
+          "Drivalia": 53.8,
+          "Drive on Holidays": 42.72,
+          "Tangerine": 24.92
+        },
+        "2027-01-31": {
+          "Autounion": 41.54,
+          "Cael": 54.64,
+          "Drivalia": 50.7,
+          "Drive on Holidays": 40.63,
+          "Tangerine": 24.92
+        },
+        "2027-02-01": {
+          "Autounion": 37.83,
+          "Cael": 54.64,
+          "Drivalia": 49.44,
+          "Drive on Holidays": 39.78,
+          "Tangerine": 25.51
         }
       },
       "medium": {
-        "2026-12-01": {
-          "Autounion": 55.76,
-          "Cael": 68.08,
-          "Drivalia": 24.22,
-          "Drive on Holidays": 34.38,
-          "Tangerine": 15.32
-        },
-        "2026-12-02": {
-          "Autounion": 53.64,
-          "Cael": 66.46,
-          "Drivalia": 23.3,
-          "Drive on Holidays": 33.27,
-          "Tangerine": 15.32
-        },
-        "2026-12-03": {
-          "Autounion": 50.35,
-          "Cael": 64.47,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 15.32
-        },
         "2026-12-04": {
           "Autounion": 55.76,
           "Cael": 68.08,
-          "Drivalia": 24.22,
+          "Drivalia": 16.68,
           "Drive on Holidays": 34.38,
-          "Tangerine": 15.32
+          "Tangerine": 26.29
         },
         "2026-12-05": {
           "Autounion": 55.76,
-          "Cael": 94.0,
-          "Drivalia": 24.22,
+          "Cael": 105.42,
+          "Drivalia": 16.68,
           "Drive on Holidays": 34.38,
-          "Tangerine": 12.94
+          "Tangerine": 26.29
         },
         "2026-12-06": {
-          "Autounion": 56.43,
-          "Cael": 98.61,
-          "Drivalia": 24.22,
-          "Drive on Holidays": 34.38,
-          "Tangerine": 12.94
+          "Autounion": 50.35,
+          "Cael": 95.21,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 32.2,
+          "Tangerine": 24.87
         },
         "2026-12-07": {
-          "Autounion": 50.2,
-          "Cael": 87.37,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 13.17
+          "Autounion": 55.76,
+          "Cael": 99.17,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 34.38,
+          "Tangerine": 14.99
         },
         "2026-12-08": {
-          "Autounion": 51.81,
-          "Cael": 89.19,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.3,
-          "Tangerine": 13.17
+          "Autounion": 56.43,
+          "Cael": 99.17,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 34.38,
+          "Tangerine": 14.99
         },
         "2026-12-09": {
-          "Autounion": 51.81,
-          "Cael": 89.19,
-          "Drivalia": 23.18,
-          "Drive on Holidays": 32.3,
-          "Tangerine": 13.17
+          "Autounion": 53.64,
+          "Cael": 96.59,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 33.27,
+          "Tangerine": 14.82
         },
         "2026-12-10": {
-          "Autounion": 55.76,
-          "Cael": 87.27,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 13.17
+          "Autounion": 52.43,
+          "Cael": 89.19,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 32.3,
+          "Tangerine": 14.82
         },
         "2026-12-11": {
-          "Autounion": null,
-          "Cael": 107.72,
-          "Drivalia": 120.74,
-          "Drive on Holidays": 32.3,
-          "Tangerine": 13.58
+          "Autounion": 50.2,
+          "Cael": 105.32,
+          "Drivalia": 62.01,
+          "Drive on Holidays": 32.2,
+          "Tangerine": 14.29
         },
         "2026-12-12": {
-          "Autounion": null,
-          "Cael": 103.47,
-          "Drivalia": 133.6,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 13.58
+          "Autounion": 55.76,
+          "Cael": 113.34,
+          "Drivalia": 69.7,
+          "Drive on Holidays": 34.38,
+          "Tangerine": 14.29
         },
         "2026-12-13": {
-          "Autounion": 56.25,
-          "Cael": 103.58,
-          "Drivalia": 113.78,
-          "Drive on Holidays": 63.86,
-          "Tangerine": 13.58
+          "Autounion": 376.39,
+          "Cael": 107.72,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 67.13,
+          "Tangerine": 14.29
         },
         "2026-12-14": {
-          "Autounion": 72.05,
-          "Cael": 108.79,
-          "Drivalia": 115.61,
-          "Drive on Holidays": 65.36,
-          "Tangerine": 21.65
+          "Autounion": 59.69,
+          "Cael": 114.19,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 67.13,
+          "Tangerine": 21.96
         },
         "2026-12-15": {
-          "Autounion": 57.85,
-          "Cael": 111.11,
-          "Drivalia": 117.02,
-          "Drive on Holidays": 65.38,
-          "Tangerine": 21.65
+          "Autounion": 56.76,
+          "Cael": 114.25,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 64.45,
+          "Tangerine": 21.96
         },
         "2026-12-16": {
-          "Autounion": null,
-          "Cael": 108.57,
-          "Drivalia": 121.64,
-          "Drive on Holidays": 67.74,
-          "Tangerine": 21.65
+          "Autounion": 87.24,
+          "Cael": 107.72,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 67.14,
+          "Tangerine": 21.96
         },
         "2026-12-17": {
-          "Autounion": 66.7,
-          "Cael": 114.19,
-          "Drivalia": 120.74,
-          "Drive on Holidays": 67.13,
-          "Tangerine": 21.65
+          "Autounion": 82.76,
+          "Cael": 110.5,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 64.45,
+          "Tangerine": 21.96
         },
         "2026-12-18": {
-          "Autounion": 63.43,
-          "Cael": 167.77,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 64.45,
-          "Tangerine": 89.8
+          "Autounion": 87.02,
+          "Cael": 219.92,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 67.13,
+          "Tangerine": 81.95
         },
         "2026-12-19": {
-          "Autounion": 140.08,
-          "Cael": 233.09,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 112.0,
-          "Tangerine": 89.8
+          "Autounion": 84.26,
+          "Cael": 220.54,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 116.68,
+          "Tangerine": 81.95
         },
         "2026-12-20": {
-          "Autounion": 135.32,
-          "Cael": 256.8,
-          "Drivalia": 110.91,
-          "Drive on Holidays": 109.62,
-          "Tangerine": 86.74
+          "Autounion": 158.54,
+          "Cael": 237.37,
+          "Drivalia": 69.7,
+          "Drive on Holidays": 124.21,
+          "Tangerine": 88.2
         },
         "2026-12-21": {
-          "Autounion": 135.32,
-          "Cael": 255.1,
-          "Drivalia": 110.91,
-          "Drive on Holidays": 109.62,
-          "Tangerine": 114.0
+          "Autounion": 140.08,
+          "Cael": 269.94,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 112.0,
+          "Tangerine": 110.78
         },
         "2026-12-22": {
-          "Autounion": 157.95,
-          "Cael": 277.51,
-          "Drivalia": 129.46,
-          "Drive on Holidays": 124.21,
-          "Tangerine": 133.07
+          "Autounion": 158.54,
+          "Cael": 305.0,
+          "Drivalia": 69.7,
+          "Drive on Holidays": 133.44,
+          "Tangerine": 125.38
         },
         "2026-12-23": {
-          "Autounion": 148.41,
-          "Cael": 300.0,
-          "Drivalia": 121.64,
-          "Drive on Holidays": 117.72,
-          "Tangerine": 125.03
+          "Autounion": 147.31,
+          "Cael": 299.65,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 125.34,
+          "Tangerine": 116.5
         },
         "2026-12-24": {
-          "Autounion": 1135.33,
-          "Cael": 262.61,
-          "Drivalia": 111.99,
-          "Drive on Holidays": 109.65,
-          "Tangerine": 115.11
+          "Autounion": null,
+          "Cael": 301.93,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 125.34,
+          "Tangerine": 116.5
         },
         "2026-12-25": {
-          "Autounion": 1109.81,
-          "Cael": 270.65,
-          "Drivalia": 120.74,
-          "Drive on Holidays": 116.68,
-          "Tangerine": 151.12
+          "Autounion": 1224.03,
+          "Cael": 307.43,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 125.34,
+          "Tangerine": 141.15
         },
         "2026-12-26": {
-          "Autounion": 147.31,
-          "Cael": 273.41,
-          "Drivalia": 120.74,
-          "Drive on Holidays": 116.68,
-          "Tangerine": 151.12
+          "Autounion": 183.62,
+          "Cael": 273.31,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 120.32,
+          "Tangerine": 134.22
         },
         "2026-12-27": {
-          "Autounion": 147.31,
-          "Cael": 274.59,
-          "Drivalia": 120.74,
-          "Drive on Holidays": 116.68,
-          "Tangerine": 151.12
+          "Autounion": 193.1,
+          "Cael": 272.16,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 125.34,
+          "Tangerine": 141.15
         },
         "2026-12-28": {
-          "Autounion": 140.08,
-          "Cael": 285.44,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 112.0,
-          "Tangerine": 136.75
+          "Autounion": 177.38,
+          "Cael": 271.94,
+          "Drivalia": 59.49,
+          "Drive on Holidays": 117.76,
+          "Tangerine": 122.81
         },
         "2026-12-29": {
-          "Autounion": 135.32,
-          "Cael": 276.69,
-          "Drivalia": 110.91,
-          "Drive on Holidays": 109.62,
-          "Tangerine": 132.1
+          "Autounion": 183.62,
+          "Cael": 318.14,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 112.0,
+          "Tangerine": 127.13
         },
         "2026-12-30": {
-          "Autounion": 148.41,
-          "Cael": 268.04,
-          "Drivalia": 121.64,
-          "Drive on Holidays": 117.72,
-          "Tangerine": 144.88
+          "Autounion": 183.62,
+          "Cael": 265.92,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 112.0,
+          "Tangerine": 127.13
         },
         "2026-12-31": {
           "Autounion": null,
-          "Cael": 254.3,
-          "Drivalia": 129.94,
-          "Drive on Holidays": 124.21,
-          "Tangerine": 154.78
+          "Cael": 256.19,
+          "Drivalia": 60.06,
+          "Drive on Holidays": 109.65,
+          "Tangerine": 124.0
         },
         "2027-01-01": {
-          "Autounion": 1163.96,
-          "Cael": 201.25,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 112.0,
-          "Tangerine": 43.13
+          "Autounion": null,
+          "Cael": 206.58,
+          "Drivalia": 69.7,
+          "Drive on Holidays": 124.21,
+          "Tangerine": 39.96
         },
         "2027-01-02": {
-          "Autounion": 42.28,
-          "Cael": 177.91,
-          "Drivalia": 70.04,
-          "Drive on Holidays": 109.65,
-          "Tangerine": 42.06
+          "Autounion": 43.34,
+          "Cael": 168.34,
+          "Drivalia": 71.8,
+          "Drive on Holidays": 112.0,
+          "Tangerine": 35.31
         },
         "2027-01-03": {
-          "Autounion": 43.64,
-          "Cael": 115.81,
-          "Drivalia": 72.3,
-          "Drive on Holidays": 69.95,
-          "Tangerine": 43.43
+          "Autounion": 50.66,
+          "Cael": 121.41,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 38.45
         },
         "2027-01-04": {
-          "Autounion": 44.55,
-          "Cael": 68.35,
-          "Drivalia": 73.81,
-          "Drive on Holidays": 70.63,
-          "Tangerine": 29.52
+          "Autounion": 41.87,
+          "Cael": 66.08,
+          "Drivalia": 69.36,
+          "Drive on Holidays": 67.51,
+          "Tangerine": 27.54
         },
         "2027-01-05": {
-          "Autounion": 49.29,
-          "Cael": 69.68,
-          "Drivalia": 76.07,
-          "Drive on Holidays": 72.5,
-          "Tangerine": 30.44
+          "Autounion": 50.66,
+          "Cael": 70.71,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 28.92
         },
         "2027-01-06": {
-          "Autounion": 45.58,
-          "Cael": 69.19,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 30.21
+          "Autounion": 50.66,
+          "Cael": 70.71,
+          "Drivalia": 78.18,
+          "Drive on Holidays": null,
+          "Tangerine": 28.92
         },
         "2027-01-07": {
-          "Autounion": 49.06,
+          "Autounion": 52.65,
           "Cael": 72.47,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 32.51
+          "Tangerine": 30.05
         },
         "2027-01-08": {
-          "Autounion": 47.19,
-          "Cael": 70.71,
-          "Drivalia": 78.18,
-          "Drive on Holidays": 74.02,
-          "Tangerine": 31.28
-        },
-        "2027-01-09": {
-          "Autounion": 47.19,
-          "Cael": 70.71,
-          "Drivalia": 78.18,
-          "Drive on Holidays": 74.02,
-          "Tangerine": 31.28
-        },
-        "2027-01-10": {
           "Autounion": 48.92,
           "Cael": 69.19,
           "Drivalia": 75.51,
           "Drive on Holidays": 71.87,
-          "Tangerine": 30.21
+          "Tangerine": 28.46
         },
-        "2027-01-11": {
-          "Autounion": 52.65,
-          "Cael": 72.47,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 34.48
-        },
-        "2027-01-12": {
-          "Autounion": 47.19,
-          "Cael": 70.71,
-          "Drivalia": 78.18,
-          "Drive on Holidays": 74.02,
-          "Tangerine": 33.17
-        },
-        "2027-01-13": {
-          "Autounion": 52.65,
-          "Cael": 72.47,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 34.48
-        },
-        "2027-01-14": {
-          "Autounion": 52.65,
-          "Cael": 72.47,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 34.48
-        },
-        "2027-01-15": {
+        "2027-01-09": {
           "Autounion": 50.66,
           "Cael": 70.71,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 32.69
+          "Tangerine": 29.46
+        },
+        "2027-01-10": {
+          "Autounion": 54.95,
+          "Cael": 74.49,
+          "Drivalia": 84.81,
+          "Drive on Holidays": 79.36,
+          "Tangerine": 31.96
+        },
+        "2027-01-11": {
+          "Autounion": 50.66,
+          "Cael": 70.71,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 29.31
+        },
+        "2027-01-12": {
+          "Autounion": 50.66,
+          "Cael": 70.71,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 29.31
+        },
+        "2027-01-13": {
+          "Autounion": 50.66,
+          "Cael": 70.71,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 29.31
+        },
+        "2027-01-14": {
+          "Autounion": 46.84,
+          "Cael": 67.78,
+          "Drivalia": 72.3,
+          "Drive on Holidays": 69.95,
+          "Tangerine": 27.83
+        },
+        "2027-01-15": {
+          "Autounion": null,
+          "Cael": null,
+          "Drivalia": 72.3,
+          "Drive on Holidays": 69.95,
+          "Tangerine": 28.47
         },
         "2027-01-16": {
-          "Autounion": 49.06,
-          "Cael": 68.08,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 33.99
+          "Autounion": null,
+          "Cael": 66.46,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 30.18
         },
         "2027-01-17": {
-          "Autounion": 59.41,
-          "Cael": 65.05,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 31.58
+          "Autounion": 47.19,
+          "Cael": 66.46,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 30.18
         },
         "2027-01-18": {
           "Autounion": 50.66,
           "Cael": 66.46,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 33.09
+          "Tangerine": 31.44
         },
         "2027-01-19": {
-          "Autounion": 45.58,
-          "Cael": 65.05,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 31.95
-        },
-        "2027-01-20": {
           "Autounion": 52.65,
           "Cael": 68.08,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 34.4
+          "Tangerine": 32.68
         },
-        "2027-01-21": {
-          "Autounion": 50.66,
+        "2027-01-20": {
+          "Autounion": 204.66,
           "Cael": 66.46,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 33.09
+          "Tangerine": 31.44
         },
-        "2027-01-22": {
-          "Autounion": null,
+        "2027-01-21": {
+          "Autounion": 52.65,
           "Cael": 68.08,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 35.62
+          "Tangerine": 32.68
+        },
+        "2027-01-22": {
+          "Autounion": 47.19,
+          "Cael": 66.46,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 32.23
         },
         "2027-01-23": {
-          "Autounion": 61.16,
-          "Cael": 65.05,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 33.1
+          "Autounion": 212.72,
+          "Cael": 68.08,
+          "Drivalia": 81.26,
+          "Drive on Holidays": 76.51,
+          "Tangerine": 33.49
         },
         "2027-01-24": {
+          "Autounion": 212.72,
+          "Cael": 68.08,
+          "Drivalia": 81.26,
+          "Drive on Holidays": 76.51,
+          "Tangerine": 33.49
+        },
+        "2027-01-25": {
+          "Autounion": 47.19,
+          "Cael": 66.46,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 34.67
+        },
+        "2027-01-26": {
+          "Autounion": 51.2,
+          "Cael": 69.95,
+          "Drivalia": 84.81,
+          "Drive on Holidays": 79.36,
+          "Tangerine": 37.6
+        },
+        "2027-01-27": {
           "Autounion": 49.06,
           "Cael": 68.08,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 35.62
+          "Tangerine": 36.03
         },
-        "2027-01-25": {
-          "Autounion": 41.4,
+        "2027-01-28": {
+          "Autounion": 43.97,
           "Cael": 61.64,
           "Drivalia": 67.86,
           "Drive on Holidays": 65.7,
-          "Tangerine": 34.16
+          "Tangerine": 31.78
         },
-        "2027-01-26": {
-          "Autounion": 43.64,
-          "Cael": 63.75,
-          "Drivalia": 72.3,
-          "Drive on Holidays": 69.95,
-          "Tangerine": 35.04
+        "2027-01-29": {
+          "Autounion": 43.97,
+          "Cael": 61.64,
+          "Drivalia": 67.86,
+          "Drive on Holidays": 65.7,
+          "Tangerine": 33.0
         },
-        "2027-01-27": {
+        "2027-01-30": {
+          "Autounion": null,
+          "Cael": 65.05,
+          "Drivalia": 75.51,
+          "Drive on Holidays": 71.87,
+          "Tangerine": 35.08
+        },
+        "2027-01-31": {
+          "Autounion": 46.1,
+          "Cael": 62.75,
+          "Drivalia": 71.15,
+          "Drive on Holidays": 68.36,
+          "Tangerine": 33.06
+        },
+        "2027-02-01": {
           "Autounion": 44.96,
           "Cael": 61.83,
           "Drivalia": 69.39,
           "Drive on Holidays": 66.93,
-          "Tangerine": 34.16
-        },
-        "2027-01-28": {
-          "Autounion": 41.4,
-          "Cael": 61.64,
-          "Drivalia": 67.86,
-          "Drive on Holidays": 65.7,
-          "Tangerine": 34.16
-        },
-        "2027-01-29": {
-          "Autounion": 53.4,
-          "Cael": 61.64,
-          "Drivalia": 67.86,
-          "Drive on Holidays": 65.7,
-          "Tangerine": 33.81
+          "Tangerine": 36.99
         }
       },
       "large": {
-        "2026-12-01": {
-          "Autounion": 62.67,
-          "Cael": 417.35,
-          "Drivalia": 58.86,
-          "Drive on Holidays": 47.52,
-          "Tangerine": 60.19
-        },
-        "2026-12-02": {
-          "Autounion": 60.3,
-          "Cael": 405.05,
-          "Drivalia": 56.63,
-          "Drive on Holidays": 45.98,
-          "Tangerine": 57.91
-        },
-        "2026-12-03": {
-          "Autounion": 56.6,
-          "Cael": 389.97,
-          "Drivalia": 53.16,
-          "Drive on Holidays": 44.11,
-          "Tangerine": 54.36
-        },
         "2026-12-04": {
           "Autounion": 62.67,
           "Cael": 417.35,
-          "Drivalia": 58.86,
+          "Drivalia": 54.58,
           "Drive on Holidays": 47.52,
-          "Tangerine": 60.19
+          "Tangerine": 65.19
         },
         "2026-12-05": {
           "Autounion": 62.67,
-          "Cael": 527.07,
-          "Drivalia": 58.86,
+          "Cael": 528.51,
+          "Drivalia": 54.58,
           "Drive on Holidays": 47.52,
-          "Tangerine": 32.51
+          "Tangerine": 65.19
         },
         "2026-12-06": {
-          "Autounion": 62.67,
-          "Cael": 527.07,
-          "Drivalia": 58.86,
-          "Drive on Holidays": 47.52,
-          "Tangerine": 32.51
+          "Autounion": 56.6,
+          "Cael": 496.62,
+          "Drivalia": 49.29,
+          "Drive on Holidays": 44.11,
+          "Tangerine": 28.12
         },
         "2026-12-07": {
-          "Autounion": 56.44,
-          "Cael": 485.96,
-          "Drivalia": 53.01,
-          "Drive on Holidays": 43.48,
-          "Tangerine": 36.58
+          "Autounion": 62.67,
+          "Cael": 553.31,
+          "Drivalia": 54.58,
+          "Drive on Holidays": 47.52,
+          "Tangerine": 43.97
         },
         "2026-12-08": {
-          "Autounion": 58.24,
-          "Cael": 497.79,
-          "Drivalia": 54.69,
-          "Drive on Holidays": 44.64,
-          "Tangerine": 37.74
+          "Autounion": 62.67,
+          "Cael": 556.04,
+          "Drivalia": 54.58,
+          "Drive on Holidays": 47.52,
+          "Tangerine": 43.97
         },
         "2026-12-09": {
-          "Autounion": 58.24,
-          "Cael": 497.79,
-          "Drivalia": 54.69,
-          "Drive on Holidays": 44.64,
-          "Tangerine": 37.74
+          "Autounion": 60.3,
+          "Cael": 538.83,
+          "Drivalia": 52.51,
+          "Drive on Holidays": 45.98,
+          "Tangerine": 42.31
         },
         "2026-12-10": {
-          "Autounion": 55.76,
-          "Cael": 485.27,
-          "Drivalia": 52.37,
-          "Drive on Holidays": 43.45,
-          "Tangerine": 36.14
+          "Autounion": 58.24,
+          "Cael": 524.29,
+          "Drivalia": 50.71,
+          "Drive on Holidays": 44.64,
+          "Tangerine": 40.86
         },
         "2026-12-11": {
-          "Autounion": 58.24,
-          "Cael": 618.48,
-          "Drivalia": 134.02,
-          "Drive on Holidays": 44.64,
-          "Tangerine": 43.53
+          "Autounion": 55.76,
+          "Cael": 602.82,
+          "Drivalia": 94.59,
+          "Drive on Holidays": 43.45,
+          "Tangerine": 37.96
         },
         "2026-12-12": {
-          "Autounion": 54.88,
-          "Cael": 658.33,
-          "Drivalia": 126.29,
-          "Drive on Holidays": 42.46,
-          "Tangerine": 41.01
+          "Autounion": 62.67,
+          "Cael": 891.95,
+          "Drivalia": 106.32,
+          "Drive on Holidays": 47.52,
+          "Tangerine": 42.66
         },
         "2026-12-13": {
-          "Autounion": 66.47,
-          "Cael": 852.6,
-          "Drivalia": 126.29,
-          "Drive on Holidays": 120.72,
-          "Tangerine": 41.01
+          "Autounion": 70.53,
+          "Cael": 827.09,
+          "Drivalia": 98.79,
+          "Drive on Holidays": 126.92,
+          "Tangerine": 39.64
         },
         "2026-12-14": {
-          "Autounion": 147.86,
-          "Cael": 904.3,
-          "Drivalia": 128.32,
-          "Drive on Holidays": 123.56,
-          "Tangerine": 54.64
+          "Autounion": 70.53,
+          "Cael": 833.79,
+          "Drivalia": 98.79,
+          "Drive on Holidays": 126.92,
+          "Tangerine": 50.22
         },
         "2026-12-15": {
-          "Autounion": 68.36,
-          "Cael": 905.61,
-          "Drivalia": 129.88,
-          "Drive on Holidays": 123.61,
-          "Tangerine": 55.31
+          "Autounion": 67.07,
+          "Cael": 805.83,
+          "Drivalia": 93.94,
+          "Drive on Holidays": 121.83,
+          "Tangerine": 47.76
         },
         "2026-12-16": {
-          "Autounion": 155.58,
-          "Cael": 835.03,
-          "Drivalia": 135.02,
-          "Drive on Holidays": 128.05,
-          "Tangerine": 57.49
+          "Autounion": 160.31,
+          "Cael": 760.41,
+          "Drivalia": 98.79,
+          "Drive on Holidays": 126.92,
+          "Tangerine": 50.22
         },
         "2026-12-17": {
-          "Autounion": 133.59,
-          "Cael": 825.72,
-          "Drivalia": 134.02,
-          "Drive on Holidays": 126.92,
-          "Tangerine": 57.07
+          "Autounion": 152.44,
+          "Cael": 715.01,
+          "Drivalia": 93.94,
+          "Drive on Holidays": 121.83,
+          "Tangerine": 47.76
         },
         "2026-12-18": {
-          "Autounion": 127.04,
-          "Cael": 882.69,
-          "Drivalia": 127.44,
-          "Drive on Holidays": 121.83,
-          "Tangerine": 121.41
+          "Autounion": 160.31,
+          "Cael": 828.25,
+          "Drivalia": 98.79,
+          "Drive on Holidays": 126.92,
+          "Tangerine": 149.44
         },
         "2026-12-19": {
-          "Autounion": 203.26,
-          "Cael": 1086.56,
-          "Drivalia": 127.44,
-          "Drive on Holidays": 164.1,
-          "Tangerine": 121.41
+          "Autounion": 160.31,
+          "Cael": 1170.47,
+          "Drivalia": 98.79,
+          "Drive on Holidays": 170.95,
+          "Tangerine": 149.44
         },
         "2026-12-20": {
-          "Autounion": 196.35,
-          "Cael": 1188.93,
-          "Drivalia": 123.1,
-          "Drive on Holidays": 160.6,
-          "Tangerine": 117.29
+          "Autounion": 230.05,
+          "Cael": 1196.91,
+          "Drivalia": 106.32,
+          "Drive on Holidays": 181.99,
+          "Tangerine": 160.84
         },
         "2026-12-21": {
-          "Autounion": 196.35,
-          "Cael": 1147.51,
-          "Drivalia": 123.1,
-          "Drive on Holidays": 160.6,
-          "Tangerine": 139.45
+          "Autounion": 203.26,
+          "Cael": 1107.71,
+          "Drivalia": 93.94,
+          "Drive on Holidays": 164.1,
+          "Tangerine": 165.05
         },
         "2026-12-22": {
-          "Autounion": 229.18,
-          "Cael": 1242.95,
-          "Drivalia": 143.68,
+          "Autounion": 230.05,
+          "Cael": 1276.12,
+          "Drivalia": 106.32,
           "Drive on Holidays": 181.99,
-          "Tangerine": 162.76
+          "Tangerine": 208.58
         },
         "2026-12-23": {
-          "Autounion": 215.35,
-          "Cael": 1134.61,
-          "Drivalia": 135.02,
-          "Drive on Holidays": 172.47,
-          "Tangerine": 152.94
+          "Autounion": 213.75,
+          "Cael": 1156.03,
+          "Drivalia": 98.79,
+          "Drive on Holidays": 170.95,
+          "Tangerine": 193.8
         },
         "2026-12-24": {
-          "Autounion": 1135.33,
-          "Cael": 1062.15,
-          "Drivalia": 124.3,
-          "Drive on Holidays": 160.65,
-          "Tangerine": 140.8
+          "Autounion": 1224.03,
+          "Cael": 1150.54,
+          "Drivalia": 98.79,
+          "Drive on Holidays": 170.95,
+          "Tangerine": 193.8
         },
         "2026-12-25": {
           "Autounion": 1224.03,
-          "Cael": 1149.25,
-          "Drivalia": 134.02,
+          "Cael": 1291.73,
+          "Drivalia": 98.79,
           "Drive on Holidays": 170.95,
-          "Tangerine": 161.09
+          "Tangerine": 266.85
         },
         "2026-12-26": {
-          "Autounion": 213.75,
-          "Cael": 1172.77,
-          "Drivalia": 134.02,
-          "Drive on Holidays": 170.95,
-          "Tangerine": 161.09
+          "Autounion": 254.08,
+          "Cael": 1196.98,
+          "Drivalia": 93.94,
+          "Drive on Holidays": 164.1,
+          "Tangerine": 253.76
         },
         "2026-12-27": {
-          "Autounion": 213.75,
-          "Cael": 1075.84,
-          "Drivalia": 134.02,
+          "Autounion": 267.19,
+          "Cael": 1131.95,
+          "Drivalia": 98.79,
           "Drive on Holidays": 170.95,
-          "Tangerine": 161.09
+          "Tangerine": 189.85
         },
         "2026-12-28": {
-          "Autounion": 203.26,
-          "Cael": 1072.9,
-          "Drivalia": 127.44,
-          "Drive on Holidays": 164.1,
-          "Tangerine": 153.97
+          "Autounion": 245.44,
+          "Cael": 973.24,
+          "Drivalia": 90.75,
+          "Drive on Holidays": 160.6,
+          "Tangerine": 163.91
         },
         "2026-12-29": {
-          "Autounion": 196.35,
-          "Cael": 1066.3,
-          "Drivalia": 123.1,
-          "Drive on Holidays": 160.6,
-          "Tangerine": 148.74
+          "Autounion": 254.08,
+          "Cael": 1137.28,
+          "Drivalia": 93.94,
+          "Drive on Holidays": 164.1,
+          "Tangerine": 165.05
         },
         "2026-12-30": {
-          "Autounion": 215.35,
-          "Cael": 1124.06,
-          "Drivalia": 135.02,
-          "Drive on Holidays": 172.47,
-          "Tangerine": 163.14
+          "Autounion": 254.08,
+          "Cael": 1163.01,
+          "Drivalia": 93.94,
+          "Drive on Holidays": 164.1,
+          "Tangerine": 165.05
         },
         "2026-12-31": {
           "Autounion": null,
-          "Cael": 1166.13,
-          "Drivalia": 144.23,
-          "Drive on Holidays": 181.99,
-          "Tangerine": 174.27
+          "Cael": 1063.33,
+          "Drivalia": 91.63,
+          "Drive on Holidays": 160.65,
+          "Tangerine": 160.99
         },
         "2027-01-01": {
-          "Autounion": 1163.96,
-          "Cael": 918.2,
-          "Drivalia": 127.44,
-          "Drive on Holidays": 164.1,
-          "Tangerine": 90.3
+          "Autounion": null,
+          "Cael": 949.8,
+          "Drivalia": 106.32,
+          "Drive on Holidays": 181.99,
+          "Tangerine": 84.1
         },
         "2027-01-02": {
-          "Autounion": 64.81,
-          "Cael": 825.88,
-          "Drivalia": 104.99,
-          "Drive on Holidays": 160.65,
-          "Tangerine": 88.08
+          "Autounion": 66.45,
+          "Cael": 813.09,
+          "Drivalia": 107.64,
+          "Drive on Holidays": 164.1,
+          "Tangerine": 74.31
         },
         "2027-01-03": {
-          "Autounion": 66.91,
-          "Cael": 476.87,
-          "Drivalia": 108.38,
-          "Drive on Holidays": 95.52,
-          "Tangerine": 90.93
+          "Autounion": 72.35,
+          "Cael": 502.55,
+          "Drivalia": 117.21,
+          "Drive on Holidays": 101.07,
+          "Tangerine": 80.92
         },
         "2027-01-04": {
-          "Autounion": 68.3,
-          "Cael": 388.47,
-          "Drivalia": 110.64,
-          "Drive on Holidays": 96.44,
-          "Tangerine": 52.8
+          "Autounion": 64.19,
+          "Cael": 372.62,
+          "Drivalia": 103.98,
+          "Drive on Holidays": 92.18,
+          "Tangerine": 42.84
         },
         "2027-01-05": {
-          "Autounion": 71.64,
-          "Cael": 397.82,
-          "Drivalia": 114.04,
-          "Drive on Holidays": 98.99,
-          "Tangerine": 54.43
+          "Autounion": 72.35,
+          "Cael": 405.05,
+          "Drivalia": 117.21,
+          "Drive on Holidays": 101.07,
+          "Tangerine": 48.3
         },
         "2027-01-06": {
-          "Autounion": 69.87,
-          "Cael": 394.35,
-          "Drivalia": 113.19,
-          "Drive on Holidays": 98.12,
-          "Tangerine": 54.02
+          "Autounion": 72.35,
+          "Cael": 405.05,
+          "Drivalia": 117.21,
+          "Drive on Holidays": null,
+          "Tangerine": 48.3
         },
         "2027-01-07": {
           "Autounion": 75.2,
           "Cael": 417.35,
           "Drivalia": 121.82,
           "Drive on Holidays": 104.46,
-          "Tangerine": 58.14
+          "Tangerine": 50.2
         },
         "2027-01-08": {
-          "Autounion": 73.63,
-          "Cael": 405.05,
-          "Drivalia": 117.21,
-          "Drive on Holidays": 101.07,
-          "Tangerine": 55.15
+          "Autounion": 71.11,
+          "Cael": 394.35,
+          "Drivalia": 113.19,
+          "Drive on Holidays": 98.12,
+          "Tangerine": 48.16
         },
         "2027-01-09": {
           "Autounion": 73.63,
           "Cael": 405.05,
           "Drivalia": 117.21,
           "Drive on Holidays": 101.07,
-          "Tangerine": 55.15
+          "Tangerine": 49.87
         },
         "2027-01-10": {
-          "Autounion": 120.6,
-          "Cael": 394.35,
-          "Drivalia": 113.19,
-          "Drive on Holidays": 98.12,
-          "Tangerine": 53.26
+          "Autounion": 79.87,
+          "Cael": 431.49,
+          "Drivalia": 127.14,
+          "Drive on Holidays": 108.36,
+          "Tangerine": 54.1
         },
         "2027-01-11": {
-          "Autounion": 76.53,
-          "Cael": 417.35,
-          "Drivalia": 121.82,
-          "Drive on Holidays": 104.46,
-          "Tangerine": 64.53
+          "Autounion": 72.35,
+          "Cael": 405.05,
+          "Drivalia": 117.21,
+          "Drive on Holidays": 101.07,
+          "Tangerine": 54.28
         },
         "2027-01-12": {
-          "Autounion": 73.63,
+          "Autounion": 72.35,
           "Cael": 405.05,
           "Drivalia": 117.21,
           "Drive on Holidays": 101.07,
-          "Tangerine": 62.08
+          "Tangerine": 54.28
         },
         "2027-01-13": {
-          "Autounion": 75.2,
-          "Cael": 417.35,
-          "Drivalia": 121.82,
-          "Drive on Holidays": 104.46,
-          "Tangerine": 64.53
-        },
-        "2027-01-14": {
-          "Autounion": 76.53,
-          "Cael": 417.35,
-          "Drivalia": 121.82,
-          "Drive on Holidays": 104.46,
-          "Tangerine": 64.53
-        },
-        "2027-01-15": {
           "Autounion": 73.63,
           "Cael": 405.05,
           "Drivalia": 117.21,
           "Drive on Holidays": 101.07,
-          "Tangerine": 62.64
+          "Tangerine": 54.28
+        },
+        "2027-01-14": {
+          "Autounion": 68.09,
+          "Cael": 384.51,
+          "Drivalia": 108.38,
+          "Drive on Holidays": 95.52,
+          "Tangerine": 50.2
+        },
+        "2027-01-15": {
+          "Autounion": 68.09,
+          "Cael": null,
+          "Drivalia": 108.38,
+          "Drive on Holidays": 95.52,
+          "Tangerine": 52.67
         },
         "2027-01-16": {
-          "Autounion": 75.2,
-          "Cael": 417.35,
-          "Drivalia": 121.82,
-          "Drive on Holidays": 104.46,
-          "Tangerine": 65.11
+          "Autounion": 73.63,
+          "Cael": 405.05,
+          "Drivalia": 117.21,
+          "Drive on Holidays": 101.07,
+          "Tangerine": 56.96
         },
         "2027-01-17": {
-          "Autounion": 120.6,
-          "Cael": 394.35,
-          "Drivalia": 113.19,
-          "Drive on Holidays": 98.12,
-          "Tangerine": 60.49
+          "Autounion": 72.35,
+          "Cael": 405.05,
+          "Drivalia": 117.21,
+          "Drive on Holidays": 101.07,
+          "Tangerine": 56.96
         },
         "2027-01-18": {
           "Autounion": 73.63,
           "Cael": 405.05,
           "Drivalia": 117.21,
           "Drive on Holidays": 101.07,
-          "Tangerine": 61.06
+          "Tangerine": 55.86
         },
         "2027-01-19": {
-          "Autounion": 69.87,
-          "Cael": 394.35,
-          "Drivalia": 113.19,
-          "Drive on Holidays": 98.12,
-          "Tangerine": 58.97
-        },
-        "2027-01-20": {
           "Autounion": 76.53,
           "Cael": 417.35,
           "Drivalia": 121.82,
           "Drive on Holidays": 104.46,
-          "Tangerine": 63.47
+          "Tangerine": 58.06
         },
-        "2027-01-21": {
+        "2027-01-20": {
           "Autounion": 73.63,
           "Cael": 405.05,
           "Drivalia": 117.21,
           "Drive on Holidays": 101.07,
-          "Tangerine": 61.06
+          "Tangerine": 55.86
         },
-        "2027-01-22": {
-          "Autounion": 129.81,
+        "2027-01-21": {
+          "Autounion": 76.53,
           "Cael": 417.35,
           "Drivalia": 121.82,
           "Drive on Holidays": 104.46,
-          "Tangerine": 70.18
+          "Tangerine": 58.06
+        },
+        "2027-01-22": {
+          "Autounion": 72.35,
+          "Cael": 405.05,
+          "Drivalia": 117.21,
+          "Drive on Holidays": 101.07,
+          "Tangerine": 56.33
         },
         "2027-01-23": {
-          "Autounion": 71.11,
-          "Cael": 394.35,
-          "Drivalia": 113.19,
-          "Drive on Holidays": 98.12,
-          "Tangerine": 65.21
+          "Autounion": 76.53,
+          "Cael": 417.35,
+          "Drivalia": 121.82,
+          "Drive on Holidays": 104.46,
+          "Tangerine": 58.56
         },
         "2027-01-24": {
+          "Autounion": 76.53,
+          "Cael": 417.35,
+          "Drivalia": 121.82,
+          "Drive on Holidays": 104.46,
+          "Tangerine": 58.56
+        },
+        "2027-01-25": {
+          "Autounion": 72.35,
+          "Cael": 405.05,
+          "Drivalia": 117.21,
+          "Drive on Holidays": 101.07,
+          "Tangerine": 56.42
+        },
+        "2027-01-26": {
+          "Autounion": 79.87,
+          "Cael": 431.49,
+          "Drivalia": 127.14,
+          "Drive on Holidays": 108.36,
+          "Tangerine": 61.19
+        },
+        "2027-01-27": {
           "Autounion": 75.2,
           "Cael": 417.35,
           "Drivalia": 121.82,
           "Drive on Holidays": 104.46,
-          "Tangerine": 70.18
-        },
-        "2027-01-25": {
-          "Autounion": 108.4,
-          "Cael": 363.82,
-          "Drivalia": 101.74,
-          "Drive on Holidays": 89.7,
-          "Tangerine": 60.04
-        },
-        "2027-01-26": {
-          "Autounion": 66.91,
-          "Cael": null,
-          "Drivalia": 108.38,
-          "Drive on Holidays": 95.52,
-          "Tangerine": 63.97
-        },
-        "2027-01-27": {
-          "Autounion": 65.35,
-          "Cael": 369.93,
-          "Drivalia": 104.03,
-          "Drive on Holidays": 91.39,
-          "Tangerine": 61.4
+          "Tangerine": 58.63
         },
         "2027-01-28": {
           "Autounion": 63.91,
           "Cael": 363.82,
           "Drivalia": 101.74,
           "Drive on Holidays": 89.7,
-          "Tangerine": 60.04
+          "Tangerine": 48.96
         },
         "2027-01-29": {
           "Autounion": 63.91,
           "Cael": 363.82,
           "Drivalia": 101.74,
           "Drive on Holidays": 89.7,
-          "Tangerine": 58.81
+          "Tangerine": 48.76
+        },
+        "2027-01-30": {
+          "Autounion": 71.11,
+          "Cael": 394.35,
+          "Drivalia": 113.19,
+          "Drive on Holidays": 98.12,
+          "Tangerine": 54.25
+        },
+        "2027-01-31": {
+          "Autounion": 67.01,
+          "Cael": 376.96,
+          "Drivalia": 106.67,
+          "Drive on Holidays": 93.33,
+          "Tangerine": 51.13
+        },
+        "2027-02-01": {
+          "Autounion": 65.35,
+          "Cael": 369.93,
+          "Drivalia": 104.03,
+          "Drive on Holidays": 91.39,
+          "Tangerine": 54.61
         }
       },
       "premium": {
-        "2026-12-01": {
-          "Autounion": 249.25,
-          "Cael": 307.63,
-          "Drivalia": null,
-          "Drive on Holidays": 131.76,
-          "Tangerine": null
-        },
-        "2026-12-02": {
-          "Autounion": null,
-          "Cael": 351.87,
-          "Drivalia": 392.62,
-          "Drive on Holidays": 127.49,
-          "Tangerine": null
-        },
-        "2026-12-03": {
-          "Autounion": null,
-          "Cael": 338.84,
-          "Drivalia": 368.55,
-          "Drive on Holidays": 122.28,
-          "Tangerine": null
-        },
         "2026-12-04": {
-          "Autounion": null,
+          "Autounion": 249.25,
           "Cael": 307.63,
           "Drivalia": 408.08,
           "Drive on Holidays": 131.76,
           "Tangerine": null
         },
         "2026-12-05": {
-          "Autounion": null,
+          "Autounion": 262.27,
           "Cael": 362.49,
-          "Drivalia": null,
+          "Drivalia": 408.08,
           "Drive on Holidays": 131.76,
           "Tangerine": null
         },
         "2026-12-06": {
-          "Autounion": null,
-          "Cael": 421.0,
-          "Drivalia": null,
-          "Drive on Holidays": 131.76,
+          "Autounion": 225.11,
+          "Cael": 338.84,
+          "Drivalia": 459.42,
+          "Drive on Holidays": 122.28,
           "Tangerine": null
         },
         "2026-12-07": {
           "Autounion": null,
-          "Cael": 334.59,
+          "Cael": 374.71,
           "Drivalia": null,
-          "Drive on Holidays": 120.54,
-          "Tangerine": 449.69
+          "Drive on Holidays": 131.76,
+          "Tangerine": 492.26
         },
         "2026-12-08": {
-          "Autounion": null,
-          "Cael": 342.63,
-          "Drivalia": null,
-          "Drive on Holidays": 123.77,
-          "Tangerine": 206.21
+          "Autounion": 249.25,
+          "Cael": 362.49,
+          "Drivalia": 408.08,
+          "Drive on Holidays": 131.76,
+          "Tangerine": 492.26
         },
         "2026-12-09": {
-          "Autounion": null,
-          "Cael": 342.63,
+          "Autounion": 239.81,
+          "Cael": 351.87,
           "Drivalia": null,
-          "Drive on Holidays": 123.77,
-          "Tangerine": 206.21
+          "Drive on Holidays": 127.49,
+          "Tangerine": 473.61
         },
         "2026-12-10": {
-          "Autounion": null,
+          "Autounion": 243.68,
           "Cael": 362.49,
-          "Drivalia": 363.05,
-          "Drive on Holidays": 120.49,
-          "Tangerine": 221.93
+          "Drivalia": 379.17,
+          "Drive on Holidays": 123.77,
+          "Tangerine": 457.38
         },
         "2026-12-11": {
-          "Autounion": null,
-          "Cael": 1463.29,
-          "Drivalia": null,
-          "Drive on Holidays": 123.77,
-          "Tangerine": 254.68
+          "Autounion": 221.75,
+          "Cael": 413.9,
+          "Drivalia": 440.3,
+          "Drive on Holidays": 120.49,
+          "Tangerine": 422.05
         },
         "2026-12-12": {
-          "Autounion": null,
-          "Cael": 1396.9,
-          "Drivalia": null,
-          "Drive on Holidays": 117.73,
-          "Tangerine": 239.99
+          "Autounion": 249.25,
+          "Cael": 687.07,
+          "Drivalia": 494.91,
+          "Drive on Holidays": 131.76,
+          "Tangerine": 474.4
         },
         "2026-12-13": {
-          "Autounion": null,
-          "Cael": 405.75,
+          "Autounion": 361.56,
+          "Cael": 424.52,
           "Drivalia": null,
-          "Drive on Holidays": 201.82,
-          "Tangerine": 437.25
+          "Drive on Holidays": 234.5,
+          "Tangerine": 440.8
         },
         "2026-12-14": {
           "Autounion": null,
-          "Cael": 1772.23,
-          "Drivalia": null,
-          "Drive on Holidays": 228.28,
-          "Tangerine": 444.27
-        },
-        "2026-12-15": {
-          "Autounion": null,
-          "Cael": 414.48,
-          "Drivalia": null,
-          "Drive on Holidays": 206.63,
-          "Tangerine": 449.69
-        },
-        "2026-12-16": {
-          "Autounion": null,
-          "Cael": 1745.14,
-          "Drivalia": null,
-          "Drive on Holidays": 214.06,
-          "Tangerine": 467.47
-        },
-        "2026-12-17": {
-          "Autounion": null,
           "Cael": 424.52,
           "Drivalia": null,
-          "Drive on Holidays": 212.18,
-          "Tangerine": 464.0
+          "Drive on Holidays": 234.5,
+          "Tangerine": 440.8
         },
-        "2026-12-18": {
+        "2026-12-15": {
           "Autounion": 343.82,
           "Cael": 409.31,
           "Drivalia": null,
-          "Drive on Holidays": 225.1,
-          "Tangerine": 485.87
+          "Drive on Holidays": 203.68,
+          "Tangerine": 419.16
+        },
+        "2026-12-16": {
+          "Autounion": 413.21,
+          "Cael": 424.52,
+          "Drivalia": 459.85,
+          "Drive on Holidays": 212.18,
+          "Tangerine": 440.8
+        },
+        "2026-12-17": {
+          "Autounion": 392.94,
+          "Cael": 409.31,
+          "Drivalia": 437.28,
+          "Drive on Holidays": 203.68,
+          "Tangerine": 419.16
+        },
+        "2026-12-18": {
+          "Autounion": 413.21,
+          "Cael": 424.52,
+          "Drivalia": null,
+          "Drive on Holidays": 212.18,
+          "Tangerine": 440.8
         },
         "2026-12-19": {
-          "Autounion": null,
-          "Cael": 421.07,
+          "Autounion": 413.21,
+          "Cael": 436.69,
           "Drivalia": null,
-          "Drive on Holidays": 282.32,
+          "Drive on Holidays": 294.1,
           "Tangerine": null
         },
         "2026-12-20": {
           "Autounion": null,
-          "Cael": 412.58,
+          "Cael": 462.25,
           "Drivalia": null,
-          "Drive on Holidays": 276.3,
+          "Drive on Holidays": 313.1,
           "Tangerine": null
         },
         "2026-12-21": {
-          "Autounion": 664.26,
-          "Cael": 401.06,
-          "Drivalia": 422.42,
-          "Drive on Holidays": 276.3,
+          "Autounion": 687.63,
+          "Cael": 409.31,
+          "Drivalia": 437.28,
+          "Drive on Holidays": 282.32,
           "Tangerine": null
         },
         "2026-12-22": {
-          "Autounion": 775.34,
-          "Cael": 469.15,
-          "Drivalia": 493.05,
+          "Autounion": 778.26,
+          "Cael": 458.84,
+          "Drivalia": 494.91,
           "Drive on Holidays": 313.1,
           "Tangerine": null
         },
         "2026-12-23": {
-          "Autounion": 728.53,
-          "Cael": 462.26,
-          "Drivalia": 463.29,
-          "Drive on Holidays": 296.72,
+          "Autounion": 723.12,
+          "Cael": 450.51,
+          "Drivalia": 459.85,
+          "Drive on Holidays": 294.1,
           "Tangerine": null
         },
         "2026-12-24": {
-          "Autounion": 3832.72,
-          "Cael": 429.02,
-          "Drivalia": 426.52,
-          "Drive on Holidays": 276.39,
+          "Autounion": 4132.15,
+          "Cael": 453.66,
+          "Drivalia": 459.85,
+          "Drive on Holidays": 294.1,
           "Tangerine": null
         },
         "2026-12-25": {
-          "Autounion": null,
+          "Autounion": 4132.15,
           "Cael": 449.82,
           "Drivalia": 459.85,
           "Drive on Holidays": 294.1,
           "Tangerine": null
         },
         "2026-12-26": {
-          "Autounion": 723.12,
-          "Cael": 475.94,
-          "Drivalia": 459.85,
-          "Drive on Holidays": 294.1,
+          "Autounion": 687.63,
+          "Cael": 455.13,
+          "Drivalia": 437.28,
+          "Drive on Holidays": 282.32,
           "Tangerine": null
         },
         "2026-12-27": {
           "Autounion": 723.12,
-          "Cael": 431.41,
+          "Cael": 428.16,
           "Drivalia": 459.85,
-          "Drive on Holidays": 294.1,
+          "Drive on Holidays": 271.78,
           "Tangerine": null
         },
         "2026-12-28": {
-          "Autounion": 687.63,
-          "Cael": 412.81,
-          "Drivalia": 437.28,
-          "Drive on Holidays": 260.89,
+          "Autounion": 664.26,
+          "Cael": 404.48,
+          "Drivalia": 422.42,
+          "Drive on Holidays": 255.33,
           "Tangerine": null
         },
         "2026-12-29": {
-          "Autounion": null,
-          "Cael": 428.53,
-          "Drivalia": 422.42,
-          "Drive on Holidays": 255.33,
-          "Tangerine": 469.36
+          "Autounion": 723.12,
+          "Cael": 433.63,
+          "Drivalia": 437.28,
+          "Drive on Holidays": 260.89,
+          "Tangerine": 419.16
         },
         "2026-12-30": {
-          "Autounion": 728.53,
-          "Cael": 2206.98,
-          "Drivalia": 463.29,
-          "Drive on Holidays": 274.21,
-          "Tangerine": 514.77
+          "Autounion": 687.63,
+          "Cael": 2353.82,
+          "Drivalia": 437.28,
+          "Drive on Holidays": 260.89,
+          "Tangerine": 419.16
         },
         "2026-12-31": {
-          "Autounion": null,
-          "Cael": 2162.61,
-          "Drivalia": 494.91,
-          "Drive on Holidays": 289.34,
-          "Tangerine": 549.91
+          "Autounion": 3832.72,
+          "Cael": 1925.5,
+          "Drivalia": 426.52,
+          "Drive on Holidays": 255.41,
+          "Tangerine": 408.85
         },
         "2027-01-01": {
-          "Autounion": 3929.36,
-          "Cael": 1908.44,
-          "Drivalia": null,
-          "Drive on Holidays": 260.89,
-          "Tangerine": 485.87
+          "Autounion": null,
+          "Cael": null,
+          "Drivalia": 494.91,
+          "Drive on Holidays": 289.34,
+          "Tangerine": 474.4
         },
         "2027-01-02": {
-          "Autounion": 225.2,
-          "Cael": 510.58,
-          "Drivalia": 523.8,
-          "Drive on Holidays": 255.41,
-          "Tangerine": 473.92
+          "Autounion": 230.88,
+          "Cael": 531.28,
+          "Drivalia": 537.01,
+          "Drive on Holidays": 260.89,
+          "Tangerine": 419.16
         },
         "2027-01-03": {
-          "Autounion": 232.47,
-          "Cael": 413.9,
-          "Drivalia": null,
-          "Drive on Holidays": 249.23,
-          "Tangerine": 489.23
+          "Autounion": 251.41,
+          "Cael": 436.07,
+          "Drivalia": 392.62,
+          "Drive on Holidays": 263.72,
+          "Tangerine": 456.43
         },
         "2027-01-04": {
-          "Autounion": null,
-          "Cael": 337.55,
+          "Autounion": 223.04,
+          "Cael": 323.86,
           "Drivalia": null,
-          "Drive on Holidays": 271.0,
-          "Tangerine": 468.71
+          "Drive on Holidays": 240.52,
+          "Tangerine": 412.88
         },
         "2027-01-05": {
-          "Autounion": 244.61,
-          "Cael": 345.62,
+          "Autounion": null,
+          "Cael": 351.87,
           "Drivalia": null,
-          "Drive on Holidays": 258.31,
-          "Tangerine": 483.12
+          "Drive on Holidays": 284.0,
+          "Tangerine": 465.41
         },
         "2027-01-06": {
-          "Autounion": null,
-          "Cael": 342.63,
+          "Autounion": 251.41,
+          "Cael": 351.87,
           "Drivalia": null,
-          "Drive on Holidays": 256.03,
-          "Tangerine": 479.52
+          "Drive on Holidays": null,
+          "Tangerine": 465.41
         },
         "2027-01-07": {
           "Autounion": null,
           "Cael": 307.63,
           "Drivalia": null,
-          "Drive on Holidays": 272.56,
-          "Tangerine": 516.09
+          "Drive on Holidays": 293.53,
+          "Tangerine": 483.74
         },
         "2027-01-08": {
-          "Autounion": 273.71,
-          "Cael": 351.87,
-          "Drivalia": 392.62,
-          "Drive on Holidays": 263.72,
-          "Tangerine": 480.45
+          "Autounion": null,
+          "Cael": 290.91,
+          "Drivalia": null,
+          "Drive on Holidays": 275.72,
+          "Tangerine": 449.4
         },
         "2027-01-09": {
           "Autounion": null,
-          "Cael": 351.87,
+          "Cael": 298.68,
           "Drivalia": null,
           "Drive on Holidays": 263.72,
-          "Tangerine": 480.45
+          "Tangerine": 465.33
         },
         "2027-01-10": {
-          "Autounion": 242.79,
-          "Cael": 290.91,
-          "Drivalia": null,
-          "Drive on Holidays": 256.03,
-          "Tangerine": 464.0
+          "Autounion": 272.69,
+          "Cael": 317.91,
+          "Drivalia": 425.86,
+          "Drive on Holidays": 282.73,
+          "Tangerine": 504.74
         },
         "2027-01-11": {
-          "Autounion": null,
-          "Cael": 362.49,
-          "Drivalia": null,
-          "Drive on Holidays": 272.56,
-          "Tangerine": 537.46
-        },
-        "2027-01-12": {
-          "Autounion": null,
-          "Cael": 351.87,
-          "Drivalia": null,
-          "Drive on Holidays": 263.72,
-          "Tangerine": 517.1
-        },
-        "2027-01-13": {
-          "Autounion": null,
-          "Cael": 362.49,
-          "Drivalia": null,
-          "Drive on Holidays": 272.56,
-          "Tangerine": 537.46
-        },
-        "2027-01-14": {
-          "Autounion": 261.31,
-          "Cael": 307.63,
-          "Drivalia": 408.08,
-          "Drive on Holidays": 272.56,
-          "Tangerine": 537.46
-        },
-        "2027-01-15": {
           "Autounion": 251.41,
           "Cael": 298.68,
-          "Drivalia": 392.62,
+          "Drivalia": null,
           "Drive on Holidays": 263.72,
-          "Tangerine": 480.45
+          "Tangerine": 432.4
+        },
+        "2027-01-12": {
+          "Autounion": 251.41,
+          "Cael": 298.68,
+          "Drivalia": null,
+          "Drive on Holidays": 263.72,
+          "Tangerine": 432.4
+        },
+        "2027-01-13": {
+          "Autounion": 251.41,
+          "Cael": 298.68,
+          "Drivalia": null,
+          "Drive on Holidays": 263.72,
+          "Tangerine": 432.4
+        },
+        "2027-01-14": {
+          "Autounion": null,
+          "Cael": 283.75,
+          "Drivalia": null,
+          "Drive on Holidays": 249.23,
+          "Tangerine": 399.83
+        },
+        "2027-01-15": {
+          "Autounion": 232.47,
+          "Cael": null,
+          "Drivalia": 363.05,
+          "Drive on Holidays": 249.23,
+          "Tangerine": 383.14
         },
         "2027-01-16": {
-          "Autounion": null,
-          "Cael": 307.63,
+          "Autounion": 251.41,
+          "Cael": 298.68,
           "Drivalia": null,
-          "Drive on Holidays": 272.56,
-          "Tangerine": 499.38
+          "Drive on Holidays": 263.72,
+          "Tangerine": 414.35
         },
         "2027-01-17": {
-          "Autounion": 242.79,
-          "Cael": 290.91,
-          "Drivalia": 379.17,
-          "Drive on Holidays": 256.03,
-          "Tangerine": 464.0
+          "Autounion": null,
+          "Cael": 298.68,
+          "Drivalia": null,
+          "Drive on Holidays": 263.72,
+          "Tangerine": 414.35
         },
         "2027-01-18": {
           "Autounion": null,
           "Cael": 298.68,
           "Drivalia": null,
           "Drive on Holidays": 263.72,
-          "Tangerine": 252.68
+          "Tangerine": 449.41
         },
         "2027-01-19": {
-          "Autounion": null,
-          "Cael": 290.91,
-          "Drivalia": null,
-          "Drive on Holidays": 256.03,
-          "Tangerine": 244.02
-        },
-        "2027-01-20": {
           "Autounion": null,
           "Cael": 307.63,
           "Drivalia": null,
           "Drive on Holidays": 272.56,
-          "Tangerine": 262.63
+          "Tangerine": 467.12
+        },
+        "2027-01-20": {
+          "Autounion": null,
+          "Cael": 298.68,
+          "Drivalia": null,
+          "Drive on Holidays": 263.72,
+          "Tangerine": 449.41
         },
         "2027-01-21": {
-          "Autounion": 251.41,
-          "Cael": 351.87,
-          "Drivalia": 392.62,
-          "Drive on Holidays": 263.72,
-          "Tangerine": 252.68
+          "Autounion": null,
+          "Cael": 307.63,
+          "Drivalia": null,
+          "Drive on Holidays": 272.56,
+          "Tangerine": 467.12
         },
         "2027-01-22": {
-          "Autounion": 261.31,
-          "Cael": 362.49,
+          "Autounion": null,
+          "Cael": 298.68,
           "Drivalia": null,
-          "Drive on Holidays": 293.53,
-          "Tangerine": 284.91
+          "Drive on Holidays": 263.72,
+          "Tangerine": 432.4
         },
         "2027-01-23": {
-          "Autounion": 242.79,
-          "Cael": 290.91,
-          "Drivalia": 379.17,
-          "Drive on Holidays": 256.03,
-          "Tangerine": 264.72
+          "Autounion": null,
+          "Cael": 307.63,
+          "Drivalia": null,
+          "Drive on Holidays": 272.56,
+          "Tangerine": 449.43
         },
         "2027-01-24": {
           "Autounion": null,
           "Cael": 307.63,
           "Drivalia": null,
           "Drive on Holidays": 272.56,
-          "Tangerine": 284.91
+          "Tangerine": 449.43
         },
         "2027-01-25": {
-          "Autounion": 218.21,
-          "Cael": 316.26,
+          "Autounion": null,
+          "Cael": 298.68,
           "Drivalia": null,
-          "Drive on Holidays": 252.07,
-          "Tangerine": 268.07
+          "Drive on Holidays": 263.72,
+          "Tangerine": 414.35
         },
         "2027-01-26": {
-          "Autounion": 232.47,
-          "Cael": 283.75,
+          "Autounion": null,
+          "Cael": 317.91,
           "Drivalia": null,
-          "Drive on Holidays": 249.23,
-          "Tangerine": 285.59
+          "Drive on Holidays": 282.73,
+          "Tangerine": 449.44
         },
         "2027-01-27": {
-          "Autounion": 223.13,
-          "Cael": 273.15,
-          "Drivalia": 348.46,
-          "Drive on Holidays": 238.46,
-          "Tangerine": 274.12
+          "Autounion": null,
+          "Cael": 307.63,
+          "Drivalia": null,
+          "Drive on Holidays": 272.56,
+          "Tangerine": 430.67
         },
         "2027-01-28": {
           "Autounion": 218.21,
-          "Cael": 316.26,
+          "Cael": 268.7,
           "Drivalia": 340.78,
           "Drive on Holidays": 252.07,
-          "Tangerine": 268.07
+          "Tangerine": 359.65
         },
         "2027-01-29": {
           "Autounion": 218.21,
-          "Cael": 316.26,
-          "Drivalia": null,
-          "Drive on Holidays": 234.07,
-          "Tangerine": 274.16
+          "Cael": 268.7,
+          "Drivalia": 340.78,
+          "Drive on Holidays": 252.07,
+          "Tangerine": 416.82
+        },
+        "2027-01-30": {
+          "Autounion": 242.79,
+          "Cael": 290.91,
+          "Drivalia": 379.17,
+          "Drive on Holidays": 256.03,
+          "Tangerine": 463.77
+        },
+        "2027-01-31": {
+          "Autounion": 228.8,
+          "Cael": 278.26,
+          "Drivalia": 357.31,
+          "Drive on Holidays": 262.25,
+          "Tangerine": 437.04
+        },
+        "2027-02-01": {
+          "Autounion": 223.13,
+          "Cael": 273.15,
+          "Drivalia": 348.46,
+          "Drive on Holidays": 256.81,
+          "Tangerine": 459.57
         }
       },
       "estate": {
-        "2026-12-01": {
-          "Autounion": 58.56,
-          "Cael": 98.8,
-          "Drivalia": null,
-          "Drive on Holidays": 84.99,
-          "Tangerine": 34.31
-        },
-        "2026-12-02": {
-          "Autounion": null,
-          "Cael": 96.24,
-          "Drivalia": 459.45,
-          "Drive on Holidays": 82.22,
-          "Tangerine": 33.01
-        },
-        "2026-12-03": {
-          "Autounion": null,
-          "Cael": 93.1,
-          "Drivalia": 431.29,
-          "Drive on Holidays": 78.87,
-          "Tangerine": 30.99
-        },
         "2026-12-04": {
           "Autounion": 58.56,
           "Cael": 98.8,
           "Drivalia": 477.54,
           "Drive on Holidays": 84.99,
-          "Tangerine": 34.31
+          "Tangerine": 26.29
         },
         "2026-12-05": {
           "Autounion": 58.56,
           "Cael": 122.94,
-          "Drivalia": null,
+          "Drivalia": 477.54,
           "Drive on Holidays": 84.99,
-          "Tangerine": 34.31
+          "Tangerine": 26.29
         },
         "2026-12-06": {
-          "Autounion": null,
+          "Autounion": 52.89,
+          "Cael": 115.59,
+          "Drivalia": 537.62,
+          "Drive on Holidays": 78.87,
+          "Tangerine": 24.87
+        },
+        "2026-12-07": {
+          "Autounion": 58.56,
           "Cael": 122.94,
           "Drivalia": null,
           "Drive on Holidays": 84.99,
-          "Tangerine": 34.31
-        },
-        "2026-12-07": {
-          "Autounion": 52.73,
-          "Cael": 114.27,
-          "Drivalia": null,
-          "Drive on Holidays": 77.75,
-          "Tangerine": 26.88
+          "Tangerine": 24.08
         },
         "2026-12-08": {
-          "Autounion": 54.41,
-          "Cael": 116.77,
+          "Autounion": 58.56,
+          "Cael": 122.94,
           "Drivalia": null,
-          "Drive on Holidays": 79.83,
-          "Tangerine": 27.09
+          "Drive on Holidays": 84.99,
+          "Tangerine": 24.08
         },
         "2026-12-09": {
-          "Autounion": 54.41,
-          "Cael": 116.77,
+          "Autounion": 56.34,
+          "Cael": 119.64,
           "Drivalia": null,
-          "Drive on Holidays": 79.83,
-          "Tangerine": 27.09
+          "Drive on Holidays": 82.22,
+          "Tangerine": 23.3
         },
         "2026-12-10": {
-          "Autounion": 58.56,
-          "Cael": 115.91,
-          "Drivalia": null,
-          "Drive on Holidays": 77.71,
-          "Tangerine": 26.88
+          "Autounion": 54.41,
+          "Cael": 116.77,
+          "Drivalia": 443.71,
+          "Drive on Holidays": 79.83,
+          "Tangerine": 23.3
         },
         "2026-12-11": {
-          "Autounion": null,
-          "Cael": 148.41,
-          "Drivalia": 548.58,
-          "Drive on Holidays": 79.83,
-          "Tangerine": 29.83
+          "Autounion": 52.1,
+          "Cael": 138.9,
+          "Drivalia": 525.26,
+          "Drive on Holidays": 77.71,
+          "Tangerine": 23.3
         },
         "2026-12-12": {
-          "Autounion": null,
-          "Cael": 157.17,
+          "Autounion": 58.56,
+          "Cael": 158.54,
           "Drivalia": null,
-          "Drive on Holidays": 75.93,
-          "Tangerine": 28.98
+          "Drive on Holidays": 84.99,
+          "Tangerine": 24.08
         },
         "2026-12-13": {
-          "Autounion": 71.8,
-          "Cael": 171.33,
+          "Autounion": 321.41,
+          "Cael": 169.48,
           "Drivalia": null,
-          "Drive on Holidays": 91.33,
-          "Tangerine": 28.98
+          "Drive on Holidays": 120.21,
+          "Tangerine": 23.3
         },
         "2026-12-14": {
-          "Autounion": null,
-          "Cael": 180.8,
-          "Drivalia": null,
-          "Drive on Holidays": 93.47,
-          "Tangerine": null
-        },
-        "2026-12-15": {
-          "Autounion": 73.84,
-          "Cael": 181.06,
-          "Drivalia": null,
-          "Drive on Holidays": 93.52,
-          "Tangerine": null
-        },
-        "2026-12-16": {
-          "Autounion": null,
-          "Cael": 147.36,
-          "Drivalia": null,
-          "Drive on Holidays": 96.88,
-          "Tangerine": null
-        },
-        "2026-12-17": {
-          "Autounion": 76.19,
-          "Cael": 178.84,
+          "Autounion": 321.41,
+          "Cael": 202.01,
           "Drivalia": null,
           "Drive on Holidays": 96.02,
           "Tangerine": null
         },
-        "2026-12-18": {
+        "2026-12-15": {
           "Autounion": 72.45,
-          "Cael": 226.67,
+          "Cael": 195.57,
           "Drivalia": null,
           "Drive on Holidays": 92.17,
           "Tangerine": null
         },
-        "2026-12-19": {
-          "Autounion": 199.24,
-          "Cael": 253.91,
+        "2026-12-16": {
+          "Autounion": 98.62,
+          "Cael": 169.8,
+          "Drivalia": 548.58,
+          "Drive on Holidays": 98.91,
+          "Tangerine": null
+        },
+        "2026-12-17": {
+          "Autounion": 382.04,
+          "Cael": 178.75,
           "Drivalia": null,
-          "Drive on Holidays": 218.46,
+          "Drive on Holidays": 92.17,
+          "Tangerine": null
+        },
+        "2026-12-18": {
+          "Autounion": 95.24,
+          "Cael": 358.67,
+          "Drivalia": null,
+          "Drive on Holidays": 96.02,
+          "Tangerine": null
+        },
+        "2026-12-19": {
+          "Autounion": 95.24,
+          "Cael": 388.52,
+          "Drivalia": null,
+          "Drive on Holidays": 227.58,
           "Tangerine": null
         },
         "2026-12-20": {
-          "Autounion": 192.46,
-          "Cael": 428.06,
-          "Drivalia": 503.94,
-          "Drive on Holidays": 213.8,
+          "Autounion": 225.5,
+          "Cael": 447.23,
+          "Drivalia": 590.42,
+          "Drive on Holidays": 242.28,
           "Tangerine": null
         },
         "2026-12-21": {
-          "Autounion": 192.46,
-          "Cael": 400.87,
-          "Drivalia": 503.94,
-          "Drive on Holidays": 213.8,
+          "Autounion": 199.24,
+          "Cael": 409.12,
+          "Drivalia": 521.66,
+          "Drive on Holidays": 218.46,
           "Tangerine": null
         },
         "2026-12-22": {
-          "Autounion": 224.65,
-          "Cael": 472.07,
-          "Drivalia": 588.2,
+          "Autounion": 225.5,
+          "Cael": 469.85,
+          "Drivalia": 590.42,
           "Drive on Holidays": 242.28,
           "Tangerine": null
         },
         "2026-12-23": {
-          "Autounion": 607.15,
-          "Cael": 428.06,
-          "Drivalia": 552.7,
-          "Drive on Holidays": 229.61,
+          "Autounion": 209.52,
+          "Cael": 422.37,
+          "Drivalia": 548.58,
+          "Drive on Holidays": 227.58,
           "Tangerine": null
         },
         "2026-12-24": {
-          "Autounion": 3726.46,
-          "Cael": 401.33,
-          "Drivalia": 508.83,
-          "Drive on Holidays": 213.87,
+          "Autounion": 4017.59,
+          "Cael": 422.37,
+          "Drivalia": 548.58,
+          "Drive on Holidays": 227.58,
           "Tangerine": null
         },
         "2026-12-25": {
-          "Autounion": null,
-          "Cael": 424.33,
+          "Autounion": 4017.59,
+          "Cael": 422.17,
           "Drivalia": 548.58,
           "Drive on Holidays": 227.58,
           "Tangerine": null
         },
         "2026-12-26": {
-          "Autounion": 209.52,
-          "Cael": 445.85,
-          "Drivalia": 548.58,
-          "Drive on Holidays": 227.58,
+          "Autounion": 235.46,
+          "Cael": 427.93,
+          "Drivalia": 521.66,
+          "Drive on Holidays": 218.46,
           "Tangerine": null
         },
         "2026-12-27": {
-          "Autounion": 209.52,
-          "Cael": 423.43,
+          "Autounion": 247.61,
+          "Cael": 400.94,
           "Drivalia": 548.58,
           "Drive on Holidays": 227.58,
           "Tangerine": null
         },
         "2026-12-28": {
-          "Autounion": 199.24,
-          "Cael": 386.6,
-          "Drivalia": 521.66,
-          "Drive on Holidays": 218.46,
-          "Tangerine": null
-        },
-        "2026-12-29": {
-          "Autounion": 192.46,
-          "Cael": 363.06,
+          "Autounion": 227.45,
+          "Cael": 378.83,
           "Drivalia": 503.94,
           "Drive on Holidays": 213.8,
           "Tangerine": null
         },
-        "2026-12-30": {
-          "Autounion": 211.09,
-          "Cael": 360.02,
-          "Drivalia": 552.7,
-          "Drive on Holidays": 229.61,
-          "Tangerine": null
-        },
-        "2026-12-31": {
-          "Autounion": null,
-          "Cael": 345.96,
-          "Drivalia": 590.42,
-          "Drive on Holidays": 242.28,
-          "Tangerine": null
-        },
-        "2027-01-01": {
-          "Autounion": 3820.42,
-          "Cael": 202.27,
+        "2026-12-29": {
+          "Autounion": 235.46,
+          "Cael": 407.05,
           "Drivalia": 521.66,
           "Drive on Holidays": 218.46,
           "Tangerine": null
         },
-        "2027-01-02": {
-          "Autounion": 53.27,
-          "Cael": 231.27,
-          "Drivalia": null,
+        "2026-12-30": {
+          "Autounion": 235.46,
+          "Cael": 427.83,
+          "Drivalia": 521.66,
+          "Drive on Holidays": 218.46,
+          "Tangerine": null
+        },
+        "2026-12-31": {
+          "Autounion": 3726.46,
+          "Cael": 425.83,
+          "Drivalia": 508.83,
           "Drive on Holidays": 213.87,
           "Tangerine": null
         },
-        "2027-01-03": {
-          "Autounion": 54.99,
-          "Cael": 139.31,
+        "2027-01-01": {
+          "Autounion": null,
+          "Cael": 313.92,
+          "Drivalia": 590.42,
+          "Drive on Holidays": 242.28,
+          "Tangerine": null
+        },
+        "2027-01-02": {
+          "Autounion": 54.61,
+          "Cael": 238.8,
           "Drivalia": null,
-          "Drive on Holidays": 83.08,
+          "Drive on Holidays": 218.46,
+          "Tangerine": null
+        },
+        "2027-01-03": {
+          "Autounion": 59.46,
+          "Cael": 153.84,
+          "Drivalia": 459.45,
+          "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-04": {
-          "Autounion": 56.14,
-          "Cael": 109.08,
+          "Autounion": 52.76,
+          "Cael": 89.49,
           "Drivalia": null,
-          "Drive on Holidays": 83.88,
+          "Drive on Holidays": 80.17,
           "Tangerine": null
         },
         "2027-01-05": {
-          "Autounion": 237.82,
-          "Cael": 111.43,
+          "Autounion": 59.46,
+          "Cael": 96.24,
           "Drivalia": null,
-          "Drive on Holidays": 86.1,
+          "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-06": {
-          "Autounion": 57.43,
-          "Cael": 110.56,
-          "Drivalia": null,
-          "Drive on Holidays": 85.34,
+          "Autounion": 349.18,
+          "Cael": 96.24,
+          "Drivalia": 459.45,
+          "Drive on Holidays": null,
           "Tangerine": null
         },
         "2027-01-07": {
           "Autounion": 61.81,
-          "Cael": 116.35,
+          "Cael": 98.8,
           "Drivalia": null,
           "Drive on Holidays": 90.85,
           "Tangerine": null
         },
         "2027-01-08": {
-          "Autounion": 244.43,
-          "Cael": 113.26,
-          "Drivalia": 459.45,
-          "Drive on Holidays": 87.91,
+          "Autounion": 57.43,
+          "Cael": 94.01,
+          "Drivalia": null,
+          "Drive on Holidays": 85.34,
           "Tangerine": null
         },
         "2027-01-09": {
           "Autounion": 59.46,
-          "Cael": 113.26,
+          "Cael": 96.24,
           "Drivalia": null,
           "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-10": {
-          "Autounion": 236.05,
-          "Cael": 122.38,
-          "Drivalia": null,
-          "Drive on Holidays": 85.34,
+          "Autounion": null,
+          "Cael": 101.75,
+          "Drivalia": 498.35,
+          "Drive on Holidays": 94.24,
           "Tangerine": null
         },
         "2027-01-11": {
           "Autounion": null,
-          "Cael": 125.61,
+          "Cael": 96.24,
           "Drivalia": null,
-          "Drive on Holidays": 90.85,
+          "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-12": {
-          "Autounion": 59.46,
-          "Cael": 113.26,
+          "Autounion": null,
+          "Cael": 96.24,
           "Drivalia": null,
           "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-13": {
-          "Autounion": null,
-          "Cael": 123.07,
+          "Autounion": 349.18,
+          "Cael": 96.24,
           "Drivalia": null,
-          "Drive on Holidays": 90.85,
+          "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-14": {
-          "Autounion": 254.06,
-          "Cael": 116.35,
-          "Drivalia": 477.54,
-          "Drive on Holidays": 90.85,
+          "Autounion": null,
+          "Cael": 91.96,
+          "Drivalia": null,
+          "Drive on Holidays": 83.08,
           "Tangerine": null
         },
         "2027-01-15": {
-          "Autounion": 244.43,
-          "Cael": 123.27,
+          "Autounion": null,
+          "Cael": null,
+          "Drivalia": 424.85,
+          "Drive on Holidays": 83.08,
+          "Tangerine": null
+        },
+        "2027-01-16": {
+          "Autounion": null,
+          "Cael": 96.24,
           "Drivalia": 459.45,
           "Drive on Holidays": 87.91,
           "Tangerine": null
         },
-        "2027-01-16": {
-          "Autounion": 61.81,
-          "Cael": 116.35,
-          "Drivalia": null,
-          "Drive on Holidays": 90.85,
-          "Tangerine": null
-        },
         "2027-01-17": {
-          "Autounion": 236.05,
-          "Cael": 120.47,
-          "Drivalia": 443.71,
-          "Drive on Holidays": 85.34,
+          "Autounion": 59.46,
+          "Cael": 96.24,
+          "Drivalia": null,
+          "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-18": {
           "Autounion": null,
-          "Cael": 124.43,
+          "Cael": 96.24,
           "Drivalia": null,
           "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-19": {
-          "Autounion": 57.43,
-          "Cael": 110.56,
+          "Autounion": null,
+          "Cael": 98.8,
           "Drivalia": null,
-          "Drive on Holidays": 85.34,
+          "Drive on Holidays": 90.85,
           "Tangerine": null
         },
         "2027-01-20": {
           "Autounion": null,
-          "Cael": 116.35,
+          "Cael": 96.24,
+          "Drivalia": null,
+          "Drive on Holidays": 87.91,
+          "Tangerine": null
+        },
+        "2027-01-21": {
+          "Autounion": null,
+          "Cael": 98.8,
           "Drivalia": null,
           "Drive on Holidays": 90.85,
           "Tangerine": null
         },
-        "2027-01-21": {
-          "Autounion": 244.43,
-          "Cael": 124.37,
-          "Drivalia": 459.45,
+        "2027-01-22": {
+          "Autounion": 59.46,
+          "Cael": 96.24,
+          "Drivalia": null,
           "Drive on Holidays": 87.91,
           "Tangerine": null
         },
-        "2027-01-22": {
-          "Autounion": 254.06,
-          "Cael": 127.82,
-          "Drivalia": 477.54,
+        "2027-01-23": {
+          "Autounion": null,
+          "Cael": 98.8,
+          "Drivalia": null,
           "Drive on Holidays": 90.85,
           "Tangerine": null
         },
-        "2027-01-23": {
-          "Autounion": 236.05,
-          "Cael": 126.94,
-          "Drivalia": 443.71,
-          "Drive on Holidays": 85.34,
-          "Tangerine": null
-        },
         "2027-01-24": {
-          "Autounion": 61.81,
-          "Cael": 116.35,
+          "Autounion": null,
+          "Cael": 98.8,
           "Drivalia": null,
           "Drive on Holidays": 90.85,
           "Tangerine": null
         },
         "2027-01-25": {
-          "Autounion": null,
-          "Cael": 102.87,
+          "Autounion": 59.46,
+          "Cael": 96.24,
           "Drivalia": null,
-          "Drive on Holidays": 78.02,
+          "Drive on Holidays": 87.91,
           "Tangerine": null
         },
         "2027-01-26": {
-          "Autounion": 54.99,
-          "Cael": 108.09,
+          "Autounion": 64.5,
+          "Cael": 101.75,
           "Drivalia": null,
-          "Drive on Holidays": 83.08,
+          "Drive on Holidays": 94.24,
           "Tangerine": null
         },
         "2027-01-27": {
-          "Autounion": 216.94,
-          "Cael": 116.56,
-          "Drivalia": 407.78,
-          "Drive on Holidays": 79.48,
+          "Autounion": 61.81,
+          "Cael": 98.8,
+          "Drivalia": null,
+          "Drive on Holidays": 90.85,
           "Tangerine": null
         },
         "2027-01-28": {
-          "Autounion": 212.15,
-          "Cael": 102.87,
+          "Autounion": 303.07,
+          "Cael": 87.66,
           "Drivalia": 398.78,
           "Drive on Holidays": 78.02,
           "Tangerine": null
         },
         "2027-01-29": {
-          "Autounion": 212.15,
-          "Cael": 102.87,
-          "Drivalia": null,
+          "Autounion": 303.07,
+          "Cael": 87.66,
+          "Drivalia": 398.78,
           "Drive on Holidays": 78.02,
+          "Tangerine": null
+        },
+        "2027-01-30": {
+          "Autounion": 337.22,
+          "Cael": 94.01,
+          "Drivalia": 443.71,
+          "Drive on Holidays": 85.34,
+          "Tangerine": null
+        },
+        "2027-01-31": {
+          "Autounion": 317.78,
+          "Cael": 90.39,
+          "Drivalia": 418.13,
+          "Drive on Holidays": 81.17,
+          "Tangerine": null
+        },
+        "2027-02-01": {
+          "Autounion": 309.91,
+          "Cael": 91.0,
+          "Drivalia": 407.78,
+          "Drive on Holidays": 79.48,
           "Tangerine": null
         }
       },
       "suvs": {
-        "2026-12-01": {
-          "Autounion": 56.43,
-          "Cael": 87.1,
-          "Drivalia": 24.22,
-          "Drive on Holidays": 34.38,
-          "Tangerine": null
-        },
-        "2026-12-02": {
-          "Autounion": 54.29,
-          "Cael": 84.9,
-          "Drivalia": 23.3,
-          "Drive on Holidays": 33.27,
-          "Tangerine": 69.73
-        },
-        "2026-12-03": {
-          "Autounion": 50.96,
-          "Cael": 82.19,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 65.45
-        },
         "2026-12-04": {
           "Autounion": 56.43,
           "Cael": 87.1,
-          "Drivalia": 24.22,
+          "Drivalia": 16.68,
           "Drive on Holidays": 34.38,
-          "Tangerine": 72.48
+          "Tangerine": 65.19
         },
         "2026-12-05": {
           "Autounion": 56.43,
           "Cael": 124.77,
-          "Drivalia": 24.22,
+          "Drivalia": 16.68,
           "Drive on Holidays": 34.38,
-          "Tangerine": 12.94
+          "Tangerine": 65.19
         },
         "2026-12-06": {
-          "Autounion": 56.43,
-          "Cael": 124.77,
-          "Drivalia": 24.22,
-          "Drive on Holidays": 34.38,
-          "Tangerine": 12.94
+          "Autounion": 50.96,
+          "Cael": 117.3,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 32.2,
+          "Tangerine": 28.12
         },
         "2026-12-07": {
-          "Autounion": 50.81,
-          "Cael": 115.96,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 13.17
+          "Autounion": 56.43,
+          "Cael": 124.77,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 34.38,
+          "Tangerine": 14.99
         },
         "2026-12-08": {
-          "Autounion": 52.43,
-          "Cael": 118.5,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.3,
-          "Tangerine": 13.17
+          "Autounion": 56.43,
+          "Cael": 124.77,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 34.38,
+          "Tangerine": 14.99
         },
         "2026-12-09": {
-          "Autounion": 52.43,
-          "Cael": 118.5,
-          "Drivalia": 23.18,
-          "Drive on Holidays": 32.3,
-          "Tangerine": 13.17
+          "Autounion": 54.29,
+          "Cael": 121.41,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 33.27,
+          "Tangerine": 14.99
         },
         "2026-12-10": {
-          "Autounion": 56.43,
-          "Cael": 115.81,
-          "Drivalia": 23.16,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 13.17
+          "Autounion": 52.43,
+          "Cael": 118.5,
+          "Drivalia": 16.68,
+          "Drive on Holidays": 32.3,
+          "Tangerine": 14.99
         },
         "2026-12-11": {
-          "Autounion": null,
-          "Cael": 144.36,
-          "Drivalia": 120.74,
-          "Drive on Holidays": 32.3,
-          "Tangerine": 13.58
+          "Autounion": 50.2,
+          "Cael": 141.0,
+          "Drivalia": 62.01,
+          "Drive on Holidays": 32.2,
+          "Tangerine": 14.35
         },
         "2026-12-12": {
-          "Autounion": null,
-          "Cael": 138.43,
-          "Drivalia": 126.29,
-          "Drive on Holidays": 32.18,
-          "Tangerine": 13.58
+          "Autounion": 56.43,
+          "Cael": 152.2,
+          "Drivalia": 69.7,
+          "Drive on Holidays": 34.38,
+          "Tangerine": 14.35
         },
         "2026-12-13": {
-          "Autounion": 63.09,
-          "Cael": 138.43,
-          "Drivalia": 113.78,
-          "Drive on Holidays": 63.86,
-          "Tangerine": 13.58
+          "Autounion": 143.78,
+          "Cael": 144.36,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 67.13,
+          "Tangerine": 14.35
         },
         "2026-12-14": {
-          "Autounion": 72.05,
-          "Cael": 141.0,
-          "Drivalia": 115.61,
-          "Drive on Holidays": 65.36,
-          "Tangerine": 21.65
-        },
-        "2026-12-15": {
-          "Autounion": 64.88,
-          "Cael": 141.19,
-          "Drivalia": 117.02,
-          "Drive on Holidays": 65.38,
-          "Tangerine": 21.65
-        },
-        "2026-12-16": {
-          "Autounion": null,
-          "Cael": 145.54,
-          "Drivalia": 121.64,
-          "Drive on Holidays": 67.74,
-          "Tangerine": 21.65
-        },
-        "2026-12-17": {
           "Autounion": 66.95,
           "Cael": 144.36,
-          "Drivalia": 120.74,
+          "Drivalia": 64.76,
           "Drive on Holidays": 67.13,
-          "Tangerine": 21.65
+          "Tangerine": 21.96
+        },
+        "2026-12-15": {
+          "Autounion": 63.66,
+          "Cael": 139.55,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 64.45,
+          "Tangerine": 21.96
+        },
+        "2026-12-16": {
+          "Autounion": 90.11,
+          "Cael": 144.36,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 67.14,
+          "Tangerine": 21.96
+        },
+        "2026-12-17": {
+          "Autounion": 82.76,
+          "Cael": 139.55,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 64.45,
+          "Tangerine": 21.96
         },
         "2026-12-18": {
-          "Autounion": 63.66,
-          "Cael": 235.6,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 64.45,
-          "Tangerine": 89.8
+          "Autounion": 87.02,
+          "Cael": 271.02,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 67.13,
+          "Tangerine": 81.95
         },
         "2026-12-19": {
-          "Autounion": 155.96,
-          "Cael": 280.41,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 120.32,
-          "Tangerine": 89.8
+          "Autounion": 87.02,
+          "Cael": 301.9,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 125.34,
+          "Tangerine": 81.95
         },
         "2026-12-20": {
-          "Autounion": 150.66,
-          "Cael": 323.4,
-          "Drivalia": 110.91,
-          "Drive on Holidays": 117.76,
-          "Tangerine": 86.74
+          "Autounion": 176.52,
+          "Cael": 328.97,
+          "Drivalia": 69.7,
+          "Drive on Holidays": 133.44,
+          "Tangerine": 88.2
         },
         "2026-12-21": {
-          "Autounion": 150.66,
-          "Cael": 317.03,
-          "Drivalia": 110.91,
-          "Drive on Holidays": 117.76,
-          "Tangerine": 114.0
+          "Autounion": 155.96,
+          "Cael": 333.89,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 120.32,
+          "Tangerine": 110.78
         },
         "2026-12-22": {
-          "Autounion": 175.86,
-          "Cael": 352.93,
-          "Drivalia": 129.46,
+          "Autounion": 176.52,
+          "Cael": 366.26,
+          "Drivalia": 69.7,
           "Drive on Holidays": 133.44,
-          "Tangerine": 133.07
+          "Tangerine": 125.38
         },
         "2026-12-23": {
-          "Autounion": 165.24,
-          "Cael": 358.27,
-          "Drivalia": 121.64,
-          "Drive on Holidays": 126.46,
-          "Tangerine": 125.03
+          "Autounion": 164.01,
+          "Cael": 350.14,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 125.34,
+          "Tangerine": 116.5
         },
         "2026-12-24": {
-          "Autounion": 2399.0,
-          "Cael": 331.69,
-          "Drivalia": 111.99,
-          "Drive on Holidays": 117.8,
-          "Tangerine": 115.11
+          "Autounion": 3443.51,
+          "Cael": 342.01,
+          "Drivalia": 64.76,
+          "Drive on Holidays": 125.34,
+          "Tangerine": 116.5
         },
         "2026-12-25": {
-          "Autounion": null,
-          "Cael": 347.1,
-          "Drivalia": 120.74,
+          "Autounion": 2137.56,
+          "Cael": 334.23,
+          "Drivalia": 64.76,
           "Drive on Holidays": 125.34,
-          "Tangerine": 151.12
+          "Tangerine": 141.15
         },
         "2026-12-26": {
-          "Autounion": 164.01,
-          "Cael": 351.77,
-          "Drivalia": 120.74,
-          "Drive on Holidays": 125.34,
-          "Tangerine": 151.12
+          "Autounion": 187.79,
+          "Cael": 345.49,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 120.32,
+          "Tangerine": 134.22
         },
         "2026-12-27": {
-          "Autounion": 164.01,
-          "Cael": 346.8,
-          "Drivalia": 120.74,
+          "Autounion": 197.48,
+          "Cael": 356.73,
+          "Drivalia": 64.76,
           "Drive on Holidays": 125.34,
-          "Tangerine": 151.12
+          "Tangerine": 141.15
         },
         "2026-12-28": {
-          "Autounion": 155.96,
-          "Cael": 336.21,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 120.32,
-          "Tangerine": 142.47
+          "Autounion": 181.4,
+          "Cael": 384.34,
+          "Drivalia": 59.49,
+          "Drive on Holidays": 117.76,
+          "Tangerine": 125.11
         },
         "2026-12-29": {
-          "Autounion": 150.66,
-          "Cael": 314.28,
-          "Drivalia": 110.91,
-          "Drive on Holidays": 117.76,
-          "Tangerine": 137.63
+          "Autounion": 187.79,
+          "Cael": 396.87,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 120.32,
+          "Tangerine": 129.52
         },
         "2026-12-30": {
-          "Autounion": 165.24,
-          "Cael": 401.54,
-          "Drivalia": 121.64,
-          "Drive on Holidays": 126.46,
-          "Tangerine": 150.94
+          "Autounion": 187.79,
+          "Cael": 409.07,
+          "Drivalia": 61.58,
+          "Drive on Holidays": 120.32,
+          "Tangerine": 129.52
         },
         "2026-12-31": {
-          "Autounion": null,
-          "Cael": 390.61,
-          "Drivalia": 129.94,
-          "Drive on Holidays": 133.44,
-          "Tangerine": 161.24
+          "Autounion": 3832.72,
+          "Cael": 341.76,
+          "Drivalia": 60.06,
+          "Drive on Holidays": 117.8,
+          "Tangerine": 126.33
         },
         "2027-01-01": {
-          "Autounion": 2032.65,
-          "Cael": 300.04,
-          "Drivalia": 114.82,
-          "Drive on Holidays": 120.32,
-          "Tangerine": 58.17
+          "Autounion": null,
+          "Cael": 274.71,
+          "Drivalia": 69.7,
+          "Drive on Holidays": 133.44,
+          "Tangerine": 45.45
         },
         "2027-01-02": {
-          "Autounion": 45.38,
-          "Cael": 262.19,
-          "Drivalia": 70.04,
-          "Drive on Holidays": 117.8,
-          "Tangerine": 56.75
+          "Autounion": 46.53,
+          "Cael": 259.52,
+          "Drivalia": 71.8,
+          "Drive on Holidays": 120.32,
+          "Tangerine": 40.16
         },
         "2027-01-03": {
-          "Autounion": 46.84,
-          "Cael": 132.6,
-          "Drivalia": 72.3,
-          "Drive on Holidays": 69.95,
-          "Tangerine": 58.57
+          "Autounion": 50.66,
+          "Cael": 139.14,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 43.72
         },
         "2027-01-04": {
-          "Autounion": 47.82,
-          "Cael": 110.11,
-          "Drivalia": 73.81,
-          "Drive on Holidays": 70.63,
-          "Tangerine": 31.76
+          "Autounion": 44.94,
+          "Cael": 106.07,
+          "Drivalia": 69.36,
+          "Drive on Holidays": 67.51,
+          "Tangerine": 28.76
         },
         "2027-01-05": {
-          "Autounion": 49.29,
-          "Cael": 121.18,
-          "Drivalia": 76.07,
-          "Drive on Holidays": 72.5,
-          "Tangerine": 32.74
+          "Autounion": 50.66,
+          "Cael": 114.32,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 30.57
         },
         "2027-01-06": {
-          "Autounion": 48.92,
-          "Cael": 111.6,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 32.49
+          "Autounion": 50.66,
+          "Cael": 114.32,
+          "Drivalia": 78.18,
+          "Drive on Holidays": null,
+          "Tangerine": 30.57
         },
         "2027-01-07": {
           "Autounion": 52.65,
           "Cael": 117.45,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 34.97
+          "Tangerine": 31.77
         },
         "2027-01-08": {
-          "Autounion": 50.66,
-          "Cael": 114.32,
-          "Drivalia": 78.18,
-          "Drive on Holidays": 74.02,
-          "Tangerine": 33.48
+          "Autounion": 48.92,
+          "Cael": 111.6,
+          "Drivalia": 75.51,
+          "Drive on Holidays": 71.87,
+          "Tangerine": 30.05
         },
         "2027-01-09": {
           "Autounion": 50.66,
           "Cael": 114.32,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 33.48
+          "Tangerine": 31.12
         },
         "2027-01-10": {
-          "Autounion": 48.92,
-          "Cael": 111.6,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 32.34
+          "Autounion": 54.95,
+          "Cael": 121.05,
+          "Drivalia": 84.81,
+          "Drive on Holidays": 79.36,
+          "Tangerine": 33.76
         },
         "2027-01-11": {
-          "Autounion": 52.65,
-          "Cael": 126.59,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 36.85
+          "Autounion": 50.66,
+          "Cael": 114.32,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 31.6
         },
         "2027-01-12": {
           "Autounion": 50.66,
           "Cael": 84.9,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 35.46
+          "Tangerine": 31.6
         },
         "2027-01-13": {
-          "Autounion": 52.65,
-          "Cael": 87.1,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 36.85
-        },
-        "2027-01-14": {
-          "Autounion": 52.65,
-          "Cael": 87.1,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 36.85
-        },
-        "2027-01-15": {
           "Autounion": 50.66,
           "Cael": 84.9,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 35.69
+          "Tangerine": 31.6
+        },
+        "2027-01-14": {
+          "Autounion": 46.84,
+          "Cael": 81.22,
+          "Drivalia": 72.3,
+          "Drive on Holidays": 69.95,
+          "Tangerine": 29.51
+        },
+        "2027-01-15": {
+          "Autounion": 232.47,
+          "Cael": null,
+          "Drivalia": 72.3,
+          "Drive on Holidays": 69.95,
+          "Tangerine": 30.97
         },
         "2027-01-16": {
-          "Autounion": 52.65,
-          "Cael": 87.1,
-          "Drivalia": 81.26,
-          "Drive on Holidays": 76.51,
-          "Tangerine": 37.1
+          "Autounion": 251.41,
+          "Cael": 84.9,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 33.48
         },
         "2027-01-17": {
-          "Autounion": 59.41,
-          "Cael": 82.98,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 34.47
+          "Autounion": 50.66,
+          "Cael": 84.9,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 33.48
         },
         "2027-01-18": {
           "Autounion": 50.66,
           "Cael": 84.9,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 34.59
+          "Tangerine": 33.09
         },
         "2027-01-19": {
-          "Autounion": 48.92,
-          "Cael": 82.98,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 33.41
-        },
-        "2027-01-20": {
           "Autounion": 52.65,
           "Cael": 87.1,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 35.95
+          "Tangerine": 34.4
+        },
+        "2027-01-20": {
+          "Autounion": null,
+          "Cael": 84.9,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 33.09
         },
         "2027-01-21": {
+          "Autounion": 52.65,
+          "Cael": 87.1,
+          "Drivalia": 81.26,
+          "Drive on Holidays": 76.51,
+          "Tangerine": 34.4
+        },
+        "2027-01-22": {
           "Autounion": 50.66,
           "Cael": 84.9,
           "Drivalia": 78.18,
           "Drive on Holidays": 74.02,
-          "Tangerine": 34.59
+          "Tangerine": 33.8
         },
-        "2027-01-22": {
-          "Autounion": 261.31,
+        "2027-01-23": {
+          "Autounion": null,
           "Cael": 87.1,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 37.02
-        },
-        "2027-01-23": {
-          "Autounion": 61.16,
-          "Cael": 82.98,
-          "Drivalia": 75.51,
-          "Drive on Holidays": 71.87,
-          "Tangerine": 34.4
+          "Tangerine": 35.13
         },
         "2027-01-24": {
+          "Autounion": null,
+          "Cael": 87.1,
+          "Drivalia": 81.26,
+          "Drive on Holidays": 76.51,
+          "Tangerine": 35.13
+        },
+        "2027-01-25": {
+          "Autounion": 50.66,
+          "Cael": 84.9,
+          "Drivalia": 78.18,
+          "Drive on Holidays": 74.02,
+          "Tangerine": 34.67
+        },
+        "2027-01-26": {
+          "Autounion": null,
+          "Cael": 89.63,
+          "Drivalia": 84.81,
+          "Drive on Holidays": 79.36,
+          "Tangerine": 37.6
+        },
+        "2027-01-27": {
           "Autounion": 52.65,
           "Cael": 87.1,
           "Drivalia": 81.26,
           "Drive on Holidays": 76.51,
-          "Tangerine": 37.02
-        },
-        "2027-01-25": {
-          "Autounion": 43.97,
-          "Cael": 77.51,
-          "Drivalia": 67.86,
-          "Drive on Holidays": 65.7,
-          "Tangerine": 34.16
-        },
-        "2027-01-26": {
-          "Autounion": 46.84,
-          "Cael": 81.22,
-          "Drivalia": 72.3,
-          "Drive on Holidays": 69.95,
-          "Tangerine": 35.04
-        },
-        "2027-01-27": {
-          "Autounion": 44.96,
-          "Cael": 78.61,
-          "Drivalia": 69.39,
-          "Drive on Holidays": 66.93,
-          "Tangerine": 34.16
+          "Tangerine": 36.03
         },
         "2027-01-28": {
           "Autounion": 43.97,
           "Cael": 77.51,
           "Drivalia": 67.86,
           "Drive on Holidays": 65.7,
-          "Tangerine": 34.16
+          "Tangerine": 31.78
         },
         "2027-01-29": {
-          "Autounion": 53.4,
+          "Autounion": 43.97,
           "Cael": 77.51,
           "Drivalia": 67.86,
           "Drive on Holidays": 65.7,
-          "Tangerine": 33.81
+          "Tangerine": 33.0
+        },
+        "2027-01-30": {
+          "Autounion": 242.79,
+          "Cael": 82.98,
+          "Drivalia": 75.51,
+          "Drive on Holidays": 71.87,
+          "Tangerine": 35.08
+        },
+        "2027-01-31": {
+          "Autounion": 46.1,
+          "Cael": 79.87,
+          "Drivalia": 71.15,
+          "Drive on Holidays": 68.36,
+          "Tangerine": 33.06
+        },
+        "2027-02-01": {
+          "Autounion": 44.96,
+          "Cael": 78.61,
+          "Drivalia": 69.39,
+          "Drive on Holidays": 66.93,
+          "Tangerine": 36.99
         }
       },
       "carriers": {
-        "2026-12-01": {
-          "Autounion": 115.21,
-          "Cael": 417.35,
-          "Drivalia": 564.37,
-          "Drive on Holidays": 91.14,
-          "Tangerine": null
-        },
-        "2026-12-02": {
-          "Autounion": 110.84,
-          "Cael": 405.05,
-          "Drivalia": 542.98,
-          "Drive on Holidays": 88.17,
-          "Tangerine": null
-        },
-        "2026-12-03": {
-          "Autounion": 104.05,
-          "Cael": 389.97,
-          "Drivalia": 509.7,
-          "Drive on Holidays": 84.58,
-          "Tangerine": null
-        },
         "2026-12-04": {
           "Autounion": 115.21,
           "Cael": 417.35,
@@ -2583,395 +2562,416 @@
         },
         "2026-12-05": {
           "Autounion": 115.21,
-          "Cael": 527.07,
+          "Cael": 528.51,
           "Drivalia": 564.37,
           "Drive on Holidays": 91.14,
           "Tangerine": null
         },
         "2026-12-06": {
-          "Autounion": 115.21,
-          "Cael": 527.07,
-          "Drivalia": 564.37,
-          "Drive on Holidays": 91.14,
+          "Autounion": 104.05,
+          "Cael": 496.62,
+          "Drivalia": 509.7,
+          "Drive on Holidays": 84.58,
           "Tangerine": null
         },
         "2026-12-07": {
-          "Autounion": 103.74,
-          "Cael": 485.96,
-          "Drivalia": 508.22,
-          "Drive on Holidays": 83.37,
-          "Tangerine": 81.78
+          "Autounion": 115.21,
+          "Cael": 553.31,
+          "Drivalia": 564.37,
+          "Drive on Holidays": 91.14,
+          "Tangerine": 146.92
         },
         "2026-12-08": {
-          "Autounion": 107.04,
-          "Cael": 497.79,
-          "Drivalia": 524.38,
-          "Drive on Holidays": 85.61,
-          "Tangerine": 84.39
+          "Autounion": 115.21,
+          "Cael": 556.04,
+          "Drivalia": 564.37,
+          "Drive on Holidays": 91.14,
+          "Tangerine": 146.92
         },
         "2026-12-09": {
-          "Autounion": 107.04,
-          "Cael": 497.79,
-          "Drivalia": 524.38,
-          "Drive on Holidays": 85.61,
-          "Tangerine": 84.39
+          "Autounion": 110.84,
+          "Cael": 538.83,
+          "Drivalia": 542.98,
+          "Drive on Holidays": 88.17,
+          "Tangerine": 141.35
         },
         "2026-12-10": {
-          "Autounion": 102.49,
-          "Cael": 485.27,
-          "Drivalia": 502.09,
-          "Drive on Holidays": 83.33,
-          "Tangerine": 80.8
+          "Autounion": 107.04,
+          "Cael": 524.29,
+          "Drivalia": 524.38,
+          "Drive on Holidays": 85.61,
+          "Tangerine": 136.51
         },
         "2026-12-11": {
-          "Autounion": 107.04,
-          "Cael": 618.48,
-          "Drivalia": null,
-          "Drive on Holidays": 85.61,
-          "Tangerine": 84.46
+          "Autounion": 102.49,
+          "Cael": 602.82,
+          "Drivalia": 617.96,
+          "Drive on Holidays": 83.33,
+          "Tangerine": 111.18
         },
         "2026-12-12": {
-          "Autounion": 100.87,
-          "Cael": 658.33,
-          "Drivalia": 608.18,
-          "Drive on Holidays": 81.43,
-          "Tangerine": 79.59
+          "Autounion": 115.21,
+          "Cael": 891.95,
+          "Drivalia": 694.61,
+          "Drive on Holidays": 91.14,
+          "Tangerine": 124.96
         },
         "2026-12-13": {
-          "Autounion": 145.52,
-          "Cael": 852.6,
-          "Drivalia": 608.18,
-          "Drive on Holidays": 337.24,
-          "Tangerine": 79.59
-        },
-        "2026-12-14": {
-          "Autounion": 147.86,
-          "Cael": 904.3,
-          "Drivalia": 617.96,
-          "Drive on Holidays": 308.37,
-          "Tangerine": 80.87
-        },
-        "2026-12-15": {
-          "Autounion": 149.66,
-          "Cael": 905.61,
-          "Drivalia": 625.5,
-          "Drive on Holidays": 337.24,
-          "Tangerine": 81.85
-        },
-        "2026-12-16": {
-          "Autounion": 155.58,
-          "Cael": 835.03,
-          "Drivalia": null,
-          "Drive on Holidays": 319.59,
-          "Tangerine": 85.09
-        },
-        "2026-12-17": {
           "Autounion": 154.42,
-          "Cael": 825.72,
+          "Cael": 827.09,
           "Drivalia": 645.39,
           "Drive on Holidays": 457.88,
-          "Tangerine": 84.46
+          "Tangerine": 116.12
+        },
+        "2026-12-14": {
+          "Autounion": 154.42,
+          "Cael": 833.79,
+          "Drivalia": 645.39,
+          "Drive on Holidays": 457.88,
+          "Tangerine": 168.39
+        },
+        "2026-12-15": {
+          "Autounion": 146.85,
+          "Cael": 805.83,
+          "Drivalia": 613.72,
+          "Drive on Holidays": 319.59,
+          "Tangerine": 160.12
+        },
+        "2026-12-16": {
+          "Autounion": 205.89,
+          "Cael": 760.41,
+          "Drivalia": 645.39,
+          "Drive on Holidays": 316.77,
+          "Tangerine": 168.39
+        },
+        "2026-12-17": {
+          "Autounion": 195.79,
+          "Cael": 715.01,
+          "Drivalia": null,
+          "Drive on Holidays": 304.08,
+          "Tangerine": 160.12
         },
         "2026-12-18": {
-          "Autounion": 146.85,
-          "Cael": 882.69,
-          "Drivalia": 613.72,
-          "Drive on Holidays": 304.08,
-          "Tangerine": 322.27
+          "Autounion": 205.89,
+          "Cael": 828.25,
+          "Drivalia": 645.39,
+          "Drive on Holidays": 316.78,
+          "Tangerine": 394.83
         },
         "2026-12-19": {
-          "Autounion": 391.59,
-          "Cael": 1086.56,
-          "Drivalia": 613.72,
-          "Drive on Holidays": 398.11,
-          "Tangerine": 322.27
+          "Autounion": 205.89,
+          "Cael": 1170.47,
+          "Drivalia": 645.39,
+          "Drive on Holidays": 414.72,
+          "Tangerine": 394.83
         },
         "2026-12-20": {
-          "Autounion": 378.28,
-          "Cael": 1188.93,
-          "Drivalia": 592.86,
-          "Drive on Holidays": 389.61,
-          "Tangerine": 311.32
-        },
-        "2026-12-21": {
-          "Autounion": 378.28,
-          "Cael": 1147.51,
-          "Drivalia": 592.86,
-          "Drive on Holidays": 389.61,
-          "Tangerine": 425.33
-        },
-        "2026-12-22": {
-          "Autounion": 441.53,
-          "Cael": 1242.95,
+          "Autounion": 443.19,
+          "Cael": 1196.91,
           "Drivalia": 694.61,
           "Drive on Holidays": 441.51,
-          "Tangerine": 496.45
+          "Tangerine": 424.94
+        },
+        "2026-12-21": {
+          "Autounion": 391.59,
+          "Cael": 1107.71,
+          "Drivalia": 613.72,
+          "Drive on Holidays": 398.11,
+          "Tangerine": 428.06
+        },
+        "2026-12-22": {
+          "Autounion": 443.19,
+          "Cael": 1276.12,
+          "Drivalia": 694.61,
+          "Drive on Holidays": 441.51,
+          "Tangerine": 484.48
         },
         "2026-12-23": {
-          "Autounion": 414.88,
-          "Cael": 1134.61,
-          "Drivalia": 650.23,
-          "Drive on Holidays": 418.41,
+          "Autounion": 411.8,
+          "Cael": 1156.03,
+          "Drivalia": 645.39,
+          "Drive on Holidays": 414.72,
           "Tangerine": null
         },
         "2026-12-24": {
-          "Autounion": 3819.54,
-          "Cael": 1062.15,
-          "Drivalia": 598.62,
-          "Drive on Holidays": 389.74,
+          "Autounion": null,
+          "Cael": 1150.54,
+          "Drivalia": 645.39,
+          "Drive on Holidays": 414.72,
           "Tangerine": null
         },
         "2026-12-25": {
-          "Autounion": 4117.95,
-          "Cael": 1149.25,
+          "Autounion": 3912.07,
+          "Cael": 1291.73,
           "Drivalia": 645.39,
           "Drive on Holidays": 414.72,
           "Tangerine": null
         },
         "2026-12-26": {
-          "Autounion": 514.75,
-          "Cael": 1172.77,
-          "Drivalia": 645.39,
-          "Drive on Holidays": 414.72,
+          "Autounion": 538.43,
+          "Cael": 1196.98,
+          "Drivalia": 613.72,
+          "Drive on Holidays": 398.11,
           "Tangerine": null
         },
         "2026-12-27": {
-          "Autounion": 514.75,
-          "Cael": 1075.84,
+          "Autounion": 566.22,
+          "Cael": 1131.95,
           "Drivalia": 645.39,
           "Drive on Holidays": 414.72,
           "Tangerine": null
         },
         "2026-12-28": {
-          "Autounion": 489.49,
-          "Cael": 1072.9,
-          "Drivalia": 613.72,
-          "Drive on Holidays": 398.11,
-          "Tangerine": null
-        },
-        "2026-12-29": {
-          "Autounion": 472.85,
-          "Cael": 1066.3,
+          "Autounion": 520.13,
+          "Cael": 973.24,
           "Drivalia": 592.86,
           "Drive on Holidays": 389.61,
           "Tangerine": null
         },
+        "2026-12-29": {
+          "Autounion": 538.43,
+          "Cael": 1137.28,
+          "Drivalia": 613.72,
+          "Drive on Holidays": 398.11,
+          "Tangerine": null
+        },
         "2026-12-30": {
-          "Autounion": 518.6,
-          "Cael": 1124.06,
-          "Drivalia": 650.23,
-          "Drive on Holidays": 418.41,
+          "Autounion": 538.43,
+          "Cael": 1163.01,
+          "Drivalia": 613.72,
+          "Drive on Holidays": 398.11,
           "Tangerine": null
         },
         "2026-12-31": {
           "Autounion": null,
-          "Cael": 1166.13,
-          "Drivalia": 694.61,
-          "Drive on Holidays": 441.51,
-          "Tangerine": 633.36
+          "Cael": 1063.33,
+          "Drivalia": 598.62,
+          "Drive on Holidays": 389.74,
+          "Tangerine": 470.89
         },
         "2027-01-01": {
-          "Autounion": 3720.08,
-          "Cael": 918.2,
-          "Drivalia": 613.72,
-          "Drive on Holidays": 398.11,
-          "Tangerine": 298.97
+          "Autounion": null,
+          "Cael": 949.8,
+          "Drivalia": 694.61,
+          "Drive on Holidays": 441.51,
+          "Tangerine": 380.07
         },
         "2027-01-02": {
-          "Autounion": 111.87,
-          "Cael": 825.88,
-          "Drivalia": 486.38,
-          "Drive on Holidays": 580.25,
-          "Tangerine": 291.62
+          "Autounion": 107.05,
+          "Cael": 813.09,
+          "Drivalia": 498.65,
+          "Drive on Holidays": 592.7,
+          "Tangerine": 335.81
         },
         "2027-01-03": {
-          "Autounion": 115.48,
-          "Cael": 476.87,
-          "Drivalia": 502.09,
-          "Drive on Holidays": 239.69,
-          "Tangerine": 301.04
+          "Autounion": 116.56,
+          "Cael": 502.55,
+          "Drivalia": 542.98,
+          "Drive on Holidays": 253.62,
+          "Tangerine": 302.55
         },
         "2027-01-04": {
-          "Autounion": 117.88,
-          "Cael": 388.47,
-          "Drivalia": 512.56,
-          "Drive on Holidays": 306.53,
-          "Tangerine": 258.08
+          "Autounion": 103.41,
+          "Cael": 372.62,
+          "Drivalia": 481.7,
+          "Drive on Holidays": 292.99,
+          "Tangerine": 258.06
         },
         "2027-01-05": {
-          "Autounion": 121.51,
-          "Cael": 397.82,
-          "Drivalia": null,
-          "Drive on Holidays": 248.41,
-          "Tangerine": 266.01
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": 542.98,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 290.89
         },
         "2027-01-06": {
-          "Autounion": 120.6,
-          "Cael": 394.35,
-          "Drivalia": null,
-          "Drive on Holidays": 311.87,
-          "Tangerine": 264.03
-        },
-        "2027-01-07": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": null,
-          "Drive on Holidays": 332.02,
-          "Tangerine": 284.17
-        },
-        "2027-01-08": {
-          "Autounion": 124.89,
+          "Autounion": 116.56,
           "Cael": 405.05,
-          "Drivalia": 542.98,
-          "Drive on Holidays": 253.62,
-          "Tangerine": 234.32
-        },
-        "2027-01-09": {
-          "Autounion": 124.89,
-          "Cael": 405.05,
-          "Drivalia": 542.98,
-          "Drive on Holidays": 321.24,
-          "Tangerine": 234.32
-        },
-        "2027-01-10": {
-          "Autounion": 120.6,
-          "Cael": 394.35,
-          "Drivalia": null,
-          "Drive on Holidays": 311.87,
-          "Tangerine": 226.29
-        },
-        "2027-01-11": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": null,
-          "Drive on Holidays": 332.02,
-          "Tangerine": 263.12
-        },
-        "2027-01-12": {
-          "Autounion": 124.89,
-          "Cael": 405.05,
-          "Drivalia": 542.98,
-          "Drive on Holidays": 321.24,
-          "Tangerine": 253.15
-        },
-        "2027-01-13": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": null,
-          "Drive on Holidays": 332.02,
-          "Tangerine": 263.12
-        },
-        "2027-01-14": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": 564.37,
-          "Drive on Holidays": 262.13,
-          "Tangerine": 263.12
-        },
-        "2027-01-15": {
-          "Autounion": 124.89,
-          "Cael": 405.05,
-          "Drivalia": 542.98,
-          "Drive on Holidays": 253.62,
-          "Tangerine": 252.6
-        },
-        "2027-01-16": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": 564.37,
-          "Drive on Holidays": 332.02,
-          "Tangerine": 262.55
-        },
-        "2027-01-17": {
-          "Autounion": 120.6,
-          "Cael": 394.35,
-          "Drivalia": 524.38,
-          "Drive on Holidays": 246.22,
-          "Tangerine": 243.95
-        },
-        "2027-01-18": {
-          "Autounion": 124.89,
-          "Cael": 405.05,
-          "Drivalia": 542.98,
-          "Drive on Holidays": 321.24,
-          "Tangerine": 211.23
-        },
-        "2027-01-19": {
-          "Autounion": 120.6,
-          "Cael": 394.35,
-          "Drivalia": 524.38,
-          "Drive on Holidays": 311.87,
-          "Tangerine": 204.0
-        },
-        "2027-01-20": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": 564.37,
-          "Drive on Holidays": 332.02,
-          "Tangerine": 219.55
-        },
-        "2027-01-21": {
-          "Autounion": 124.89,
-          "Cael": 405.05,
-          "Drivalia": 542.98,
-          "Drive on Holidays": 253.62,
-          "Tangerine": 211.23
-        },
-        "2027-01-22": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": 564.37,
-          "Drive on Holidays": 262.13,
-          "Tangerine": 238.39
-        },
-        "2027-01-23": {
-          "Autounion": 120.6,
-          "Cael": 394.35,
-          "Drivalia": 524.38,
-          "Drive on Holidays": 246.22,
-          "Tangerine": 221.5
-        },
-        "2027-01-24": {
-          "Autounion": 129.81,
-          "Cael": 417.35,
-          "Drivalia": 564.37,
-          "Drive on Holidays": 332.02,
-          "Tangerine": 238.39
-        },
-        "2027-01-25": {
-          "Autounion": 108.4,
-          "Cael": 363.82,
-          "Drivalia": 471.29,
-          "Drive on Holidays": 285.12,
-          "Tangerine": 224.1
-        },
-        "2027-01-26": {
-          "Autounion": 115.48,
-          "Cael": null,
           "Drivalia": null,
           "Drive on Holidays": null,
-          "Tangerine": 238.75
+          "Tangerine": 290.89
+        },
+        "2027-01-07": {
+          "Autounion": 121.16,
+          "Cael": 417.35,
+          "Drivalia": 564.37,
+          "Drive on Holidays": 332.02,
+          "Tangerine": 302.34
+        },
+        "2027-01-08": {
+          "Autounion": 112.58,
+          "Cael": 394.35,
+          "Drivalia": 524.38,
+          "Drive on Holidays": 311.87,
+          "Tangerine": 260.54
+        },
+        "2027-01-09": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": 542.98,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 269.77
+        },
+        "2027-01-10": {
+          "Autounion": 126.44,
+          "Cael": 431.49,
+          "Drivalia": null,
+          "Drive on Holidays": 271.91,
+          "Tangerine": 292.62
+        },
+        "2027-01-11": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": null,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 182.56
+        },
+        "2027-01-12": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": null,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 182.56
+        },
+        "2027-01-13": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": null,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 182.56
+        },
+        "2027-01-14": {
+          "Autounion": 107.79,
+          "Cael": 384.51,
+          "Drivalia": 502.09,
+          "Drive on Holidays": 303.6,
+          "Tangerine": 168.81
+        },
+        "2027-01-15": {
+          "Autounion": 107.79,
+          "Cael": null,
+          "Drivalia": 502.09,
+          "Drive on Holidays": 239.69,
+          "Tangerine": 258.71
+        },
+        "2027-01-16": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": null,
+          "Drive on Holidays": 253.62,
+          "Tangerine": 279.78
+        },
+        "2027-01-17": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": 542.98,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 279.78
+        },
+        "2027-01-18": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": null,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 247.56
+        },
+        "2027-01-19": {
+          "Autounion": 121.16,
+          "Cael": 417.35,
+          "Drivalia": null,
+          "Drive on Holidays": 332.02,
+          "Tangerine": 257.31
+        },
+        "2027-01-20": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": 542.98,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 247.56
+        },
+        "2027-01-21": {
+          "Autounion": 121.16,
+          "Cael": 417.35,
+          "Drivalia": 564.37,
+          "Drive on Holidays": 332.02,
+          "Tangerine": 257.31
+        },
+        "2027-01-22": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": 542.98,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 238.18
+        },
+        "2027-01-23": {
+          "Autounion": 121.16,
+          "Cael": 417.35,
+          "Drivalia": 564.37,
+          "Drive on Holidays": 332.02,
+          "Tangerine": 247.56
+        },
+        "2027-01-24": {
+          "Autounion": 121.16,
+          "Cael": 417.35,
+          "Drivalia": 564.37,
+          "Drive on Holidays": 332.02,
+          "Tangerine": 247.56
+        },
+        "2027-01-25": {
+          "Autounion": 116.56,
+          "Cael": 405.05,
+          "Drivalia": null,
+          "Drive on Holidays": 321.24,
+          "Tangerine": 279.7
+        },
+        "2027-01-26": {
+          "Autounion": 126.44,
+          "Cael": 431.49,
+          "Drivalia": 588.97,
+          "Drive on Holidays": 344.41,
+          "Tangerine": 303.39
         },
         "2027-01-27": {
-          "Autounion": 110.84,
-          "Cael": 369.93,
-          "Drivalia": 481.92,
-          "Drive on Holidays": 290.48,
-          "Tangerine": 229.15
+          "Autounion": 121.16,
+          "Cael": 417.35,
+          "Drivalia": 564.37,
+          "Drive on Holidays": 332.02,
+          "Tangerine": 290.72
         },
         "2027-01-28": {
-          "Autounion": 108.4,
+          "Autounion": 101.17,
           "Cael": 363.82,
           "Drivalia": 471.29,
-          "Drive on Holidays": 285.12,
-          "Tangerine": 224.1
+          "Drive on Holidays": 315.13,
+          "Tangerine": 242.77
         },
         "2027-01-29": {
-          "Autounion": 108.4,
+          "Autounion": 101.17,
           "Cael": 363.82,
           "Drivalia": 471.29,
-          "Drive on Holidays": 285.12,
-          "Tangerine": 213.98
+          "Drive on Holidays": 315.13,
+          "Tangerine": 229.57
+        },
+        "2027-01-30": {
+          "Autounion": 112.58,
+          "Cael": 394.35,
+          "Drivalia": 524.38,
+          "Drive on Holidays": 311.87,
+          "Tangerine": 255.43
+        },
+        "2027-01-31": {
+          "Autounion": 106.08,
+          "Cael": 376.96,
+          "Drivalia": 494.15,
+          "Drive on Holidays": 327.86,
+          "Tangerine": 240.71
+        },
+        "2027-02-01": {
+          "Autounion": 103.46,
+          "Cael": 369.93,
+          "Drivalia": 481.92,
+          "Drive on Holidays": 321.06,
+          "Tangerine": 240.97
         }
       }
     },
